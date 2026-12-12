@@ -631,6 +631,7 @@
       { key: "elite_four", title: "Elite Four" },
       { key: "champion", title: "Champion" },
       { key: "team_eclipse", title: "Team Eclipse" },
+      { key: "frontier_brains", title: "Frontier Brains" },
       { key: "misc_special", title: "Special Trainers" }
     ];
 
@@ -811,6 +812,7 @@
       if (trainerClass.includes("eclipse") || name.includes("eclipse") || id.includes("eclipse") || image.includes("eclipse")) {
         return "team_eclipse";
       }
+      if (trainerClass.includes("brain") || normalize(trainer.section) === "frontier_brains") return "frontier_brains";
       return "misc_special";
     }
 
@@ -931,8 +933,15 @@
       const badge = (trainer.gym_badge || "").toString().trim();
       const town = (trainer.town || "").toString().trim();
       const tmRewarded = (trainer.tm_rewarded || "").toString().trim();
+      const facility = (trainer.facility || "").toString().trim();
 
       const metaEntries = [
+        facility ? `
+          <div class="meta-box">
+            <span class="meta-label">Facility</span>
+            <span class="meta-value">${escapeHtml(facility)}</span>
+          </div>
+        ` : "",
         specialty ? `
           <div class="meta-box">
             <span class="meta-label">Type Specialty</span>

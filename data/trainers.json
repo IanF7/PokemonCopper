@@ -260,13 +260,13 @@
               }
             ],
             "gender": "Male",
-            "ability_index": 1,
+            "ability_index": 2,
             "item": "Snuffluffite",
             "name": "Snuffluff",
             "types": [
               "NORMAL"
             ],
-            "ability": "Friend Guard"
+            "ability": "Fluffy"
           }
         ]
       }
@@ -340,8 +340,8 @@
                 "name": "Leafage"
               },
               {
-                "id": "STUNSPORE",
-                "name": "Stun Spore"
+                "id": "GRASSWHISTLE",
+                "name": "Grass Whistle"
               }
             ],
             "gender": "Male",
@@ -441,8 +441,8 @@
                 "name": "Leafage"
               },
               {
-                "id": "STUNSPORE",
-                "name": "Stun Spore"
+                "id": "GRASSWHISTLE",
+                "name": "Grass Whistle"
               }
             ],
             "gender": "Male",
@@ -574,8 +574,8 @@
                 "name": "Magical Leaf"
               },
               {
-                "id": "STUNSPORE",
-                "name": "Stun Spore"
+                "id": "GRASSWHISTLE",
+                "name": "Grass Whistle"
               }
             ],
             "gender": "Male",
@@ -6165,14 +6165,14 @@
               }
             ],
             "gender": "Female",
-            "ability_index": 1,
+            "ability_index": 2,
             "item": "Heavy-Duty Boots",
             "name": "Luminoth",
             "types": [
               "BUG",
               "FLYING"
             ],
-            "ability": "Oblivious"
+            "ability": "Unaware"
           },
           {
             "id": "PARAPOSSUM",
@@ -7918,7 +7918,7 @@
               "DRAGON",
               "POISON"
             ],
-            "ability": "Poison Point"
+            "ability": "Poison Lock"
           },
           {
             "id": "DRAGAPULT",
@@ -8082,7 +8082,7 @@
               "DRAGON",
               "POISON"
             ],
-            "ability": "Poison Point"
+            "ability": "Poison Lock"
           },
           {
             "id": "GOODRA",
@@ -8205,7 +8205,7 @@
               "DRAGON",
               "ROCK"
             ],
-            "ability": "Levitate"
+            "ability": "Golden Body"
           }
         ]
       }
@@ -8809,8 +8809,8 @@
                 "name": "Confusion"
               },
               {
-                "id": "STUNSPORE",
-                "name": "Stun Spore"
+                "id": "GRASSWHISTLE",
+                "name": "Grass Whistle"
               },
               {
                 "id": "GROWTH",
@@ -8905,8 +8905,8 @@
                 "name": "Confusion"
               },
               {
-                "id": "STUNSPORE",
-                "name": "Stun Spore"
+                "id": "GRASSWHISTLE",
+                "name": "Grass Whistle"
               },
               {
                 "id": "GROWTH",
@@ -9001,8 +9001,8 @@
                 "name": "Psybeam"
               },
               {
-                "id": "STUNSPORE",
-                "name": "Stun Spore"
+                "id": "GRASSWHISTLE",
+                "name": "Grass Whistle"
               },
               {
                 "id": "REFLECT",
@@ -9908,8 +9908,8 @@
                 "name": "Confusion"
               },
               {
-                "id": "STUNSPORE",
-                "name": "Stun Spore"
+                "id": "GRASSWHISTLE",
+                "name": "Grass Whistle"
               },
               {
                 "id": "GROWTH",
@@ -10064,8 +10064,8 @@
                 "name": "Confusion"
               },
               {
-                "id": "STUNSPORE",
-                "name": "Stun Spore"
+                "id": "GRASSWHISTLE",
+                "name": "Grass Whistle"
               },
               {
                 "id": "GROWTH",
@@ -10220,8 +10220,8 @@
                 "name": "Psybeam"
               },
               {
-                "id": "STUNSPORE",
-                "name": "Stun Spore"
+                "id": "GRASSWHISTLE",
+                "name": "Grass Whistle"
               },
               {
                 "id": "REFLECT",
@@ -10377,8 +10377,8 @@
                 "name": "Psybeam"
               },
               {
-                "id": "STUNSPORE",
-                "name": "Stun Spore"
+                "id": "GRASSWHISTLE",
+                "name": "Grass Whistle"
               },
               {
                 "id": "REFLECT",
@@ -11815,8 +11815,8 @@
                 "name": "Confusion"
               },
               {
-                "id": "STUNSPORE",
-                "name": "Stun Spore"
+                "id": "GRASSWHISTLE",
+                "name": "Grass Whistle"
               },
               {
                 "id": "GROWTH",
@@ -12001,8 +12001,8 @@
                 "name": "Psybeam"
               },
               {
-                "id": "STUNSPORE",
-                "name": "Stun Spore"
+                "id": "GRASSWHISTLE",
+                "name": "Grass Whistle"
               },
               {
                 "id": "REFLECT",
@@ -12188,8 +12188,8 @@
                 "name": "Psybeam"
               },
               {
-                "id": "STUNSPORE",
-                "name": "Stun Spore"
+                "id": "GRASSWHISTLE",
+                "name": "Grass Whistle"
               },
               {
                 "id": "REFLECT",
@@ -12376,8 +12376,8 @@
                 "name": "Psybeam"
               },
               {
-                "id": "STUNSPORE",
-                "name": "Stun Spore"
+                "id": "GRASSWHISTLE",
+                "name": "Grass Whistle"
               },
               {
                 "id": "REFLECT",
@@ -12503,8 +12503,8 @@
                 "name": "Confusion"
               },
               {
-                "id": "STUNSPORE",
-                "name": "Stun Spore"
+                "id": "GRASSWHISTLE",
+                "name": "Grass Whistle"
               },
               {
                 "id": "GROWTH",
@@ -12690,8 +12690,8 @@
                 "name": "Psybeam"
               },
               {
-                "id": "STUNSPORE",
-                "name": "Stun Spore"
+                "id": "GRASSWHISTLE",
+                "name": "Grass Whistle"
               },
               {
                 "id": "REFLECT",
@@ -12878,8 +12878,8 @@
                 "name": "Psybeam"
               },
               {
-                "id": "STUNSPORE",
-                "name": "Stun Spore"
+                "id": "GRASSWHISTLE",
+                "name": "Grass Whistle"
               },
               {
                 "id": "REFLECT",
@@ -13067,8 +13067,8 @@
                 "name": "Psybeam"
               },
               {
-                "id": "STUNSPORE",
-                "name": "Stun Spore"
+                "id": "GRASSWHISTLE",
+                "name": "Grass Whistle"
               },
               {
                 "id": "REFLECT",
@@ -14071,8 +14071,8 @@
                 "name": "Psychic"
               },
               {
-                "id": "STUNSPORE",
-                "name": "Stun Spore"
+                "id": "GRASSWHISTLE",
+                "name": "Grass Whistle"
               },
               {
                 "id": "REFLECT",
@@ -14204,8 +14204,8 @@
                 "name": "Psychic"
               },
               {
-                "id": "STUNSPORE",
-                "name": "Stun Spore"
+                "id": "GRASSWHISTLE",
+                "name": "Grass Whistle"
               },
               {
                 "id": "REFLECT",
@@ -16910,13 +16910,13 @@
               }
             ],
             "gender": "Male",
-            "ability_index": 1,
+            "ability_index": 2,
             "name": "Alacruico",
             "types": [
               "PSYCHIC",
               "POISON"
             ],
-            "ability": "Long Reach"
+            "ability": "Poison Point"
           }
         ]
       },
@@ -17039,7 +17039,7 @@
               }
             ],
             "gender": "Male",
-            "ability_index": 1,
+            "ability_index": 2,
             "name": "Alacruico",
             "types": [
               "PSYCHIC",
@@ -17168,7 +17168,7 @@
               }
             ],
             "gender": "Male",
-            "ability_index": 1,
+            "ability_index": 2,
             "name": "Alacruico",
             "types": [
               "PSYCHIC",
@@ -17297,7 +17297,7 @@
               }
             ],
             "gender": "Male",
-            "ability_index": 1,
+            "ability_index": 2,
             "name": "Alacruico",
             "types": [
               "PSYCHIC",
@@ -17426,7 +17426,7 @@
               }
             ],
             "gender": "Male",
-            "ability_index": 1,
+            "ability_index": 2,
             "name": "Alacruico",
             "types": [
               "PSYCHIC",
@@ -17556,13 +17556,227 @@
               }
             ],
             "gender": "Male",
-            "ability_index": 1,
+            "ability_index": 2,
             "name": "Alacruico",
             "types": [
               "PSYCHIC",
               "POISON"
             ],
             "ability": "Poison Point"
+          }
+        ]
+      },
+      {
+        "version": "Post-Game",
+        "battle_type": "",
+        "items": [
+          "Full Restore",
+          "Full Restore",
+          "Mega Ring"
+        ],
+        "pokemon": [
+          {
+            "id": "SHUCKLE",
+            "species_id": "SHUCKLE",
+            "level": 64,
+            "moves": [
+              {
+                "id": "POWERTRICK",
+                "name": "Power Trick"
+              },
+              {
+                "id": "SHELLSMASH",
+                "name": "Shell Smash"
+              },
+              {
+                "id": "STONEEDGE",
+                "name": "Stone Edge"
+              },
+              {
+                "id": "BUGBITE",
+                "name": "Bug Bite"
+              }
+            ],
+            "gender": "Male",
+            "item": "White Herb",
+            "nature": "IMPISH",
+            "ability_index": 2,
+            "ev": "252,6,0,252,0,0",
+            "name": "Shuckle",
+            "types": [
+              "BUG",
+              "ROCK"
+            ],
+            "ability": "Contrary"
+          },
+          {
+            "id": "DIABLAZE",
+            "species_id": "DIABLAZE",
+            "level": 63,
+            "moves": [
+              {
+                "id": "FLAREBLITZ",
+                "name": "Flare Blitz"
+              },
+              {
+                "id": "CRUNCH",
+                "name": "Crunch"
+              },
+              {
+                "id": "BELLYDRUM",
+                "name": "Belly Drum"
+              },
+              {
+                "id": "STOMPINGTANTRUM",
+                "name": "Stomping Tantrum"
+              }
+            ],
+            "gender": "Male",
+            "item": "Sitrus Berry",
+            "nature": "ADAMANT",
+            "ability_index": 2,
+            "ev": "252,252,6,0,0,0",
+            "name": "Diablaze",
+            "types": [
+              "FIRE",
+              "DARK"
+            ],
+            "ability": "Sheer Force"
+          },
+          {
+            "id": "WRENGADE",
+            "species_id": "WRENGADE",
+            "level": 65,
+            "moves": [
+              {
+                "id": "SUCKERPUNCH",
+                "name": "Sucker Punch"
+              },
+              {
+                "id": "BRAVEBIRD",
+                "name": "Brave Bird"
+              },
+              {
+                "id": "HEIST",
+                "name": "Heist"
+              },
+              {
+                "id": "PARTINGSHOT",
+                "name": "Parting Shot"
+              }
+            ],
+            "gender": "Male",
+            "item": "Life Orb",
+            "nature": "ADAMANT",
+            "ability_index": 0,
+            "ev": "0,252,0,252,0,6",
+            "name": "Wrengade",
+            "types": [
+              "DARK",
+              "FLYING"
+            ],
+            "ability": "Pickpocket"
+          },
+          {
+            "id": "SLOWBRO",
+            "species_id": "SLOWBRO",
+            "level": 64,
+            "moves": [
+              {
+                "id": "SCALD",
+                "name": "Scald"
+              },
+              {
+                "id": "PSYCHIC",
+                "name": "Psychic"
+              },
+              {
+                "id": "BODYPRESS",
+                "name": "Body Press"
+              },
+              {
+                "id": "IRONDEFENSE",
+                "name": "Iron Defense"
+              }
+            ],
+            "gender": "Female",
+            "item": "Leftovers",
+            "nature": "CALM",
+            "ability_index": 2,
+            "ev": "6,0,252,0,252,0",
+            "name": "Slowbro",
+            "types": [
+              "WATER",
+              "PSYCHIC"
+            ],
+            "ability": "Regenerator"
+          },
+          {
+            "id": "ALACRUICO",
+            "species_id": "ALACRUICO",
+            "level": 65,
+            "moves": [
+              {
+                "id": "TOXIC",
+                "name": "Toxic"
+              },
+              {
+                "id": "SLUDGEBOMB",
+                "name": "Sludge Bomb"
+              },
+              {
+                "id": "PSYSHOCK",
+                "name": "Psyshock"
+              },
+              {
+                "id": "HEX",
+                "name": "Hex"
+              }
+            ],
+            "gender": "Male",
+            "item": "Black Sludge",
+            "nature": "CALM",
+            "ability_index": 2,
+            "ev": "6,0,0,0,252,252",
+            "name": "Alacruico",
+            "types": [
+              "PSYCHIC",
+              "POISON"
+            ],
+            "ability": "Poison Point"
+          },
+          {
+            "id": "EELEKTROSS",
+            "species_id": "EELEKTROSS",
+            "level": 66,
+            "moves": [
+              {
+                "id": "THUNDERBOLT",
+                "name": "Thunderbolt"
+              },
+              {
+                "id": "GIGADRAIN",
+                "name": "Giga Drain"
+              },
+              {
+                "id": "FLAMETHROWER",
+                "name": "Flamethrower"
+              },
+              {
+                "id": "ACIDSPRAY",
+                "name": "Acid Spray"
+              }
+            ],
+            "gender": "Male",
+            "item": "Eelektrossite",
+            "nature": "MODEST",
+            "ability_index": 0,
+            "ev": "6,0,0,252,252,0",
+            "name": "Eelektross",
+            "types": [
+              "ELECTRIC"
+            ],
+            "ability": "Levitate"
           }
         ]
       }
@@ -17667,8 +17881,8 @@
                 "name": "Sweet Kiss"
               },
               {
-                "id": "WATERGUN",
-                "name": "Water Gun"
+                "id": "WATERPULSE",
+                "name": "Water Pulse"
               },
               {
                 "id": "BABYDOLLEYES",
@@ -18318,6 +18532,219 @@
               "FAIRY"
             ],
             "ability": "Cute Charm"
+          }
+        ]
+      },
+      {
+        "version": "Post-Game",
+        "battle_type": "",
+        "items": [
+          "Full Restore",
+          "Full Restore",
+          "Mega Ring"
+        ],
+        "pokemon": [
+          {
+            "id": "LIEPARD",
+            "species_id": "LIEPARD",
+            "level": 64,
+            "moves": [
+              {
+                "id": "FAKEOUT",
+                "name": "Fake Out"
+              },
+              {
+                "id": "SUCKERPUNCH",
+                "name": "Sucker Punch"
+              },
+              {
+                "id": "PLAYROUGH",
+                "name": "Play Rough"
+              },
+              {
+                "id": "NIGHTSLASH",
+                "name": "Night Slash"
+              }
+            ],
+            "gender": "Female",
+            "item": "Focus Sash",
+            "nature": "ADAMANT",
+            "ability_index": 1,
+            "ev": "0,252,6,252,0,0",
+            "name": "Liepard",
+            "types": [
+              "DARK"
+            ],
+            "ability": "Unburden"
+          },
+          {
+            "id": "TREENUKI",
+            "species_id": "TREENUKI",
+            "level": 63,
+            "moves": [
+              {
+                "id": "ENERGYBALL",
+                "name": "Energy Ball"
+              },
+              {
+                "id": "STRENGTHSAP",
+                "name": "Strength Sap"
+              },
+              {
+                "id": "PSYCHIC",
+                "name": "Psychic"
+              },
+              {
+                "id": "LIGHTSCREEN",
+                "name": "Light Screen"
+              }
+            ],
+            "gender": "Male",
+            "item": "Light Clay",
+            "nature": "CALM",
+            "ability_index": 1,
+            "ev": "252,0,0,0,252,6",
+            "name": "Treenuki",
+            "types": [
+              "GRASS",
+              "PSYCHIC"
+            ],
+            "ability": "Prankster"
+          },
+          {
+            "id": "WRENQUIEM",
+            "species_id": "WRENQUIEM",
+            "level": 65,
+            "moves": [
+              {
+                "id": "SPOOKYSERENADE",
+                "name": "Spooky Serenade"
+              },
+              {
+                "id": "HURRICANE",
+                "name": "Hurricane"
+              },
+              {
+                "id": "ALLURINGVOICE",
+                "name": "Alluring Voice"
+              },
+              {
+                "id": "FAKETEARS",
+                "name": "Fake Tears"
+              }
+            ],
+            "gender": "Female",
+            "item": "Lucky Horn",
+            "nature": "MODEST",
+            "ability_index": 0,
+            "ev": "0,0,0,6,252,252",
+            "name": "Wrenquiem",
+            "types": [
+              "GHOST",
+              "FLYING"
+            ],
+            "ability": "Serene Grace"
+          },
+          {
+            "id": "NINETALES",
+            "species_id": "NINETALES",
+            "level": 64,
+            "moves": [
+              {
+                "id": "FLAMETHROWER",
+                "name": "Flamethrower"
+              },
+              {
+                "id": "SOLARBEAM",
+                "name": "Solar Beam"
+              },
+              {
+                "id": "NASTYPLOT",
+                "name": "Nasty Plot"
+              },
+              {
+                "id": "SHADOWBALL",
+                "name": "Shadow Ball"
+              }
+            ],
+            "gender": "Female",
+            "item": "Charcoal",
+            "nature": "TIMID",
+            "ability_index": 2,
+            "ev": "6,0,0,252,252,0",
+            "name": "Ninetales",
+            "types": [
+              "FIRE"
+            ],
+            "ability": "Drought"
+          },
+          {
+            "id": "NAIPHORIA",
+            "species_id": "NAIPHORIA",
+            "level": 65,
+            "moves": [
+              {
+                "id": "FLOWINGDANCE",
+                "name": "Flowing Dance"
+              },
+              {
+                "id": "DRAININGKISS",
+                "name": "Draining Kiss"
+              },
+              {
+                "id": "ICEBEAM",
+                "name": "Ice Beam"
+              },
+              {
+                "id": "DAZZLINGGLEAM",
+                "name": "Dazzling Gleam"
+              }
+            ],
+            "gender": "Female",
+            "item": "Leftovers",
+            "nature": "CALM",
+            "ability_index": 1,
+            "ev": "6,0,0,0,252,252",
+            "name": "Naiphoria",
+            "types": [
+              "WATER",
+              "FAIRY"
+            ],
+            "ability": "Cute Charm"
+          },
+          {
+            "id": "FROSLASS",
+            "species_id": "FROSLASS",
+            "level": 66,
+            "moves": [
+              {
+                "id": "BLIZZARD",
+                "name": "Blizzard"
+              },
+              {
+                "id": "SHADOWBALL",
+                "name": "Shadow Ball"
+              },
+              {
+                "id": "ICYWIND",
+                "name": "Icy Wind"
+              },
+              {
+                "id": "THUNDERBOLT",
+                "name": "Thunderbolt"
+              }
+            ],
+            "gender": "Female",
+            "item": "Froslassite",
+            "nature": "MODEST",
+            "ability_index": 0,
+            "ev": "6,0,0,252,252,0",
+            "name": "Froslass",
+            "types": [
+              "ICE",
+              "GHOST"
+            ],
+            "ability": "Snow Cloak"
           }
         ]
       }
@@ -21096,11 +21523,3252 @@
               "DRAGON",
               "FLYING"
             ],
-            "ability": "Air Lock",
+            "ability": "Delta Stream",
             "form_name": "Form 1"
           }
         ]
       }
     ]
+  },
+  {
+    "id": "TOWERBRAIN",
+    "trainer_class": "TOWERBRAIN",
+    "trainer_type": "TOWERBRAIN",
+    "name": "Samson",
+    "image": "TOWERBRAIN.png",
+    "section": "frontier_brains",
+    "teams": [
+      {
+        "version": "Singles Easy",
+        "battle_type": "",
+        "items": [
+          "Mega Ring"
+        ],
+        "pokemon": [
+          {
+            "id": "REGIROCK",
+            "species_id": "REGIROCK",
+            "level": 50,
+            "moves": [
+              {
+                "id": "ROCKSLIDE",
+                "name": "Rock Slide"
+              },
+              {
+                "id": "BODYPRESS",
+                "name": "Body Press"
+              },
+              {
+                "id": "EARTHQUAKE",
+                "name": "Earthquake"
+              },
+              {
+                "id": "THUNDERWAVE",
+                "name": "Thunder Wave"
+              }
+            ],
+            "ability_index": 0,
+            "item": "Sitrus Berry",
+            "nature": "CAREFUL",
+            "ev": "126,0,3,0,0,126",
+            "name": "Regirock",
+            "types": [
+              "ROCK"
+            ],
+            "ability": "Clear Body"
+          },
+          {
+            "id": "ROOTALITY",
+            "species_id": "ROOTALITY",
+            "level": 50,
+            "moves": [
+              {
+                "id": "CRUSHINGKICK",
+                "name": "Crushing Kick"
+              },
+              {
+                "id": "KNOCKOFF",
+                "name": "Knock Off"
+              },
+              {
+                "id": "MACHPUNCH",
+                "name": "Mach Punch"
+              },
+              {
+                "id": "ICEPUNCH",
+                "name": "Ice Punch"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 1,
+            "item": "Black Belt",
+            "nature": "JOLLY",
+            "ev": "3,126,0,126,0,0",
+            "name": "Rootality",
+            "types": [
+              "FIGHTING",
+              "DARK"
+            ],
+            "ability": "Iron Fist"
+          },
+          {
+            "id": "GOLISOPOD",
+            "species_id": "GOLISOPOD",
+            "level": 50,
+            "moves": [
+              {
+                "id": "LIQUIDATION",
+                "name": "Liquidation"
+              },
+              {
+                "id": "XSCISSOR",
+                "name": "X-Scissor"
+              },
+              {
+                "id": "IRONHEAD",
+                "name": "Iron Head"
+              },
+              {
+                "id": "SUCKERPUNCH",
+                "name": "Sucker Punch"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 0,
+            "item": "Golisopite",
+            "nature": "ADAMANT",
+            "ev": "126,126,0,0,0,3",
+            "name": "Golisopod",
+            "types": [
+              "BUG",
+              "WATER"
+            ],
+            "ability": "Emergency Exit"
+          }
+        ]
+      },
+      {
+        "version": "Singles Hard",
+        "battle_type": "",
+        "items": [
+          "Mega Ring"
+        ],
+        "pokemon": [
+          {
+            "id": "REGIROCK",
+            "species_id": "REGIROCK",
+            "level": 50,
+            "moves": [
+              {
+                "id": "CURSE",
+                "name": "Curse"
+              },
+              {
+                "id": "STONEEDGE",
+                "name": "Stone Edge"
+              },
+              {
+                "id": "BODYPRESS",
+                "name": "Body Press"
+              },
+              {
+                "id": "THUNDERWAVE",
+                "name": "Thunder Wave"
+              }
+            ],
+            "ability_index": 0,
+            "item": "Leftovers",
+            "nature": "CAREFUL",
+            "ev": "252,0,6,0,0,252",
+            "name": "Regirock",
+            "types": [
+              "ROCK"
+            ],
+            "ability": "Clear Body"
+          },
+          {
+            "id": "ROOTALITY",
+            "species_id": "ROOTALITY",
+            "level": 50,
+            "moves": [
+              {
+                "id": "CLOSECOMBAT",
+                "name": "Close Combat"
+              },
+              {
+                "id": "KNOCKOFF",
+                "name": "Knock Off"
+              },
+              {
+                "id": "MACHPUNCH",
+                "name": "Mach Punch"
+              },
+              {
+                "id": "ICEPUNCH",
+                "name": "Ice Punch"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 1,
+            "item": "Life Orb",
+            "nature": "JOLLY",
+            "ev": "6,252,0,252,0,0",
+            "name": "Rootality",
+            "types": [
+              "FIGHTING",
+              "DARK"
+            ],
+            "ability": "Iron Fist"
+          },
+          {
+            "id": "GOLISOPOD",
+            "species_id": "GOLISOPOD",
+            "level": 50,
+            "moves": [
+              {
+                "id": "LIQUIDATION",
+                "name": "Liquidation"
+              },
+              {
+                "id": "LEECHLIFE",
+                "name": "Leech Life"
+              },
+              {
+                "id": "IRONHEAD",
+                "name": "Iron Head"
+              },
+              {
+                "id": "SWORDSDANCE",
+                "name": "Swords Dance"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 0,
+            "item": "Golisopite",
+            "nature": "ADAMANT",
+            "ev": "252,252,0,0,0,6",
+            "name": "Golisopod",
+            "types": [
+              "BUG",
+              "WATER"
+            ],
+            "ability": "Emergency Exit"
+          }
+        ]
+      },
+      {
+        "version": "Doubles Easy",
+        "battle_type": "DoubleBattle",
+        "items": [
+          "Mega Ring"
+        ],
+        "pokemon": [
+          {
+            "id": "ROOTALITY",
+            "species_id": "ROOTALITY",
+            "level": 50,
+            "moves": [
+              {
+                "id": "FAKEOUT",
+                "name": "Fake Out"
+              },
+              {
+                "id": "CRUSHINGKICK",
+                "name": "Crushing Kick"
+              },
+              {
+                "id": "KNOCKOFF",
+                "name": "Knock Off"
+              },
+              {
+                "id": "SUCKERPUNCH",
+                "name": "Sucker Punch"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 2,
+            "item": "Black Belt",
+            "nature": "JOLLY",
+            "ev": "3,126,0,126,0,0",
+            "name": "Rootality",
+            "types": [
+              "FIGHTING",
+              "DARK"
+            ],
+            "ability": "Scrappy"
+          },
+          {
+            "id": "SEISMITOAD",
+            "species_id": "SEISMITOAD",
+            "level": 50,
+            "moves": [
+              {
+                "id": "EARTHPOWER",
+                "name": "Earth Power"
+              },
+              {
+                "id": "SCALD",
+                "name": "Scald"
+              },
+              {
+                "id": "RAINDANCE",
+                "name": "Rain Dance"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 0,
+            "item": "Mystic Water",
+            "nature": "MODEST",
+            "ev": "126,0,0,0,126,3",
+            "name": "Seismitoad",
+            "types": [
+              "WATER",
+              "GROUND"
+            ],
+            "ability": "Swift Swim"
+          },
+          {
+            "id": "REGIROCK",
+            "species_id": "REGIROCK",
+            "level": 50,
+            "moves": [
+              {
+                "id": "ROCKSLIDE",
+                "name": "Rock Slide"
+              },
+              {
+                "id": "HAMMERARM",
+                "name": "Hammer Arm"
+              },
+              {
+                "id": "THUNDERWAVE",
+                "name": "Thunder Wave"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "ability_index": 0,
+            "item": "Sitrus Berry",
+            "nature": "CAREFUL",
+            "ev": "126,0,3,0,0,126",
+            "name": "Regirock",
+            "types": [
+              "ROCK"
+            ],
+            "ability": "Clear Body"
+          },
+          {
+            "id": "GOLISOPOD",
+            "species_id": "GOLISOPOD",
+            "level": 50,
+            "moves": [
+              {
+                "id": "FIRSTIMPRESSION",
+                "name": "First Impression"
+              },
+              {
+                "id": "XSCISSOR",
+                "name": "X-Scissor"
+              },
+              {
+                "id": "IRONHEAD",
+                "name": "Iron Head"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 0,
+            "item": "Golisopite",
+            "nature": "ADAMANT",
+            "ev": "126,126,0,0,0,3",
+            "name": "Golisopod",
+            "types": [
+              "BUG",
+              "WATER"
+            ],
+            "ability": "Emergency Exit"
+          }
+        ]
+      },
+      {
+        "version": "Doubles Hard",
+        "battle_type": "DoubleBattle",
+        "items": [
+          "Mega Ring"
+        ],
+        "pokemon": [
+          {
+            "id": "ROOTALITY",
+            "species_id": "ROOTALITY",
+            "level": 50,
+            "moves": [
+              {
+                "id": "FAKEOUT",
+                "name": "Fake Out"
+              },
+              {
+                "id": "CLOSECOMBAT",
+                "name": "Close Combat"
+              },
+              {
+                "id": "KNOCKOFF",
+                "name": "Knock Off"
+              },
+              {
+                "id": "SUCKERPUNCH",
+                "name": "Sucker Punch"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 2,
+            "item": "Life Orb",
+            "nature": "JOLLY",
+            "ev": "6,252,0,252,0,0",
+            "name": "Rootality",
+            "types": [
+              "FIGHTING",
+              "DARK"
+            ],
+            "ability": "Scrappy"
+          },
+          {
+            "id": "SEISMITOAD",
+            "species_id": "SEISMITOAD",
+            "level": 50,
+            "moves": [
+              {
+                "id": "EARTHPOWER",
+                "name": "Earth Power"
+              },
+              {
+                "id": "MUDDYWATER",
+                "name": "Muddy Water"
+              },
+              {
+                "id": "RAINDANCE",
+                "name": "Rain Dance"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 0,
+            "item": "Sitrus Berry",
+            "nature": "MODEST",
+            "ev": "252,0,0,0,252,6",
+            "name": "Seismitoad",
+            "types": [
+              "WATER",
+              "GROUND"
+            ],
+            "ability": "Swift Swim"
+          },
+          {
+            "id": "REGIROCK",
+            "species_id": "REGIROCK",
+            "level": 50,
+            "moves": [
+              {
+                "id": "ROCKSLIDE",
+                "name": "Rock Slide"
+              },
+              {
+                "id": "BODYPRESS",
+                "name": "Body Press"
+              },
+              {
+                "id": "THUNDERWAVE",
+                "name": "Thunder Wave"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "ability_index": 0,
+            "item": "Leftovers",
+            "nature": "CAREFUL",
+            "ev": "252,0,6,0,0,252",
+            "name": "Regirock",
+            "types": [
+              "ROCK"
+            ],
+            "ability": "Clear Body"
+          },
+          {
+            "id": "GOLISOPOD",
+            "species_id": "GOLISOPOD",
+            "level": 50,
+            "moves": [
+              {
+                "id": "FIRSTIMPRESSION",
+                "name": "First Impression"
+              },
+              {
+                "id": "LEECHLIFE",
+                "name": "Leech Life"
+              },
+              {
+                "id": "IRONHEAD",
+                "name": "Iron Head"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 0,
+            "item": "Golisopite",
+            "nature": "ADAMANT",
+            "ev": "252,252,0,0,0,6",
+            "name": "Golisopod",
+            "types": [
+              "BUG",
+              "WATER"
+            ],
+            "ability": "Emergency Exit"
+          }
+        ]
+      }
+    ],
+    "facility": "Battle Tower"
+  },
+  {
+    "id": "FACTORYBRAIN",
+    "trainer_class": "FACTORYBRAIN",
+    "trainer_type": "FACTORYBRAIN",
+    "name": "Maia",
+    "image": "FACTORYBRAIN.png",
+    "section": "frontier_brains",
+    "teams": [
+      {
+        "version": "Singles Easy",
+        "battle_type": "",
+        "items": [
+          "Mega Ring"
+        ],
+        "pokemon": [
+          {
+            "id": "REGICE",
+            "species_id": "REGICE",
+            "level": 50,
+            "moves": [
+              {
+                "id": "ICEBEAM",
+                "name": "Ice Beam"
+              },
+              {
+                "id": "THUNDERBOLT",
+                "name": "Thunderbolt"
+              },
+              {
+                "id": "ANCIENTPOWER",
+                "name": "Ancient Power"
+              },
+              {
+                "id": "THUNDERWAVE",
+                "name": "Thunder Wave"
+              }
+            ],
+            "ability_index": 0,
+            "item": "Never-Melt Ice",
+            "nature": "BOLD",
+            "ev": "126,0,126,0,3,0",
+            "name": "Regice",
+            "types": [
+              "ICE"
+            ],
+            "ability": "Clear Body"
+          },
+          {
+            "id": "STALPACA",
+            "species_id": "STALPACA",
+            "level": 50,
+            "moves": [
+              {
+                "id": "BODYPRESS",
+                "name": "Body Press"
+              },
+              {
+                "id": "IRONHEAD",
+                "name": "Iron Head"
+              },
+              {
+                "id": "HIGHHORSEPOWER",
+                "name": "High Horsepower"
+              },
+              {
+                "id": "YAWN",
+                "name": "Yawn"
+              }
+            ],
+            "gender": "Female",
+            "ability_index": 0,
+            "item": "Sitrus Berry",
+            "nature": "IMPISH",
+            "ev": "126,0,126,0,0,3",
+            "name": "Stalpaca",
+            "types": [
+              "STEEL",
+              "NORMAL"
+            ],
+            "ability": "Steel Wool"
+          },
+          {
+            "id": "DRAGONITE",
+            "species_id": "DRAGONITE",
+            "level": 50,
+            "moves": [
+              {
+                "id": "AIRSLASH",
+                "name": "Air Slash"
+              },
+              {
+                "id": "DRAGONPULSE",
+                "name": "Dragon Pulse"
+              },
+              {
+                "id": "FLAMETHROWER",
+                "name": "Flamethrower"
+              },
+              {
+                "id": "ROOST",
+                "name": "Roost"
+              }
+            ],
+            "gender": "Female",
+            "ability_index": 2,
+            "item": "Dragoninite",
+            "nature": "TIMID",
+            "ev": "3,0,0,126,126,0",
+            "name": "Dragonite (Azorian)",
+            "types": [
+              "DRAGON",
+              "PSYCHIC"
+            ],
+            "ability": "Multiscale",
+            "form_name": "Azorian"
+          }
+        ]
+      },
+      {
+        "version": "Singles Hard",
+        "battle_type": "",
+        "items": [
+          "Mega Ring"
+        ],
+        "pokemon": [
+          {
+            "id": "REGICE",
+            "species_id": "REGICE",
+            "level": 50,
+            "moves": [
+              {
+                "id": "ICEBEAM",
+                "name": "Ice Beam"
+              },
+              {
+                "id": "THUNDERBOLT",
+                "name": "Thunderbolt"
+              },
+              {
+                "id": "FOCUSBLAST",
+                "name": "Focus Blast"
+              },
+              {
+                "id": "THUNDERWAVE",
+                "name": "Thunder Wave"
+              }
+            ],
+            "ability_index": 0,
+            "item": "Leftovers",
+            "nature": "BOLD",
+            "ev": "252,0,252,0,6,0",
+            "name": "Regice",
+            "types": [
+              "ICE"
+            ],
+            "ability": "Clear Body"
+          },
+          {
+            "id": "STALPACA",
+            "species_id": "STALPACA",
+            "level": 50,
+            "moves": [
+              {
+                "id": "IRONDEFENSE",
+                "name": "Iron Defense"
+              },
+              {
+                "id": "BODYPRESS",
+                "name": "Body Press"
+              },
+              {
+                "id": "IRONHEAD",
+                "name": "Iron Head"
+              },
+              {
+                "id": "YAWN",
+                "name": "Yawn"
+              }
+            ],
+            "gender": "Female",
+            "ability_index": 0,
+            "item": "Chople Berry",
+            "nature": "IMPISH",
+            "ev": "252,0,252,0,0,6",
+            "name": "Stalpaca",
+            "types": [
+              "STEEL",
+              "NORMAL"
+            ],
+            "ability": "Steel Wool"
+          },
+          {
+            "id": "DRAGONITE",
+            "species_id": "DRAGONITE",
+            "level": 50,
+            "moves": [
+              {
+                "id": "HURRICANE",
+                "name": "Hurricane"
+              },
+              {
+                "id": "DRAGONPULSE",
+                "name": "Dragon Pulse"
+              },
+              {
+                "id": "FLAMETHROWER",
+                "name": "Flamethrower"
+              },
+              {
+                "id": "ROOST",
+                "name": "Roost"
+              }
+            ],
+            "gender": "Female",
+            "ability_index": 2,
+            "item": "Dragoninite",
+            "nature": "TIMID",
+            "ev": "6,0,0,252,252,0",
+            "name": "Dragonite (Azorian)",
+            "types": [
+              "DRAGON",
+              "PSYCHIC"
+            ],
+            "ability": "Multiscale",
+            "form_name": "Azorian"
+          }
+        ]
+      },
+      {
+        "version": "Doubles Easy",
+        "battle_type": "DoubleBattle",
+        "items": [
+          "Mega Ring"
+        ],
+        "pokemon": [
+          {
+            "id": "REGICE",
+            "species_id": "REGICE",
+            "level": 50,
+            "moves": [
+              {
+                "id": "ICEBEAM",
+                "name": "Ice Beam"
+              },
+              {
+                "id": "THUNDERBOLT",
+                "name": "Thunderbolt"
+              },
+              {
+                "id": "ICYWIND",
+                "name": "Icy Wind"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "ability_index": 0,
+            "item": "Never-Melt Ice",
+            "nature": "BOLD",
+            "ev": "126,0,126,0,3,0",
+            "name": "Regice",
+            "types": [
+              "ICE"
+            ],
+            "ability": "Clear Body"
+          },
+          {
+            "id": "MILOTIC",
+            "species_id": "MILOTIC",
+            "level": 50,
+            "moves": [
+              {
+                "id": "MUDDYWATER",
+                "name": "Muddy Water"
+              },
+              {
+                "id": "ICEBEAM",
+                "name": "Ice Beam"
+              },
+              {
+                "id": "RECOVER",
+                "name": "Recover"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Female",
+            "ability_index": 0,
+            "item": "Sitrus Berry",
+            "nature": "BOLD",
+            "ev": "126,0,126,0,3,0",
+            "name": "Milotic",
+            "types": [
+              "WATER"
+            ],
+            "ability": "Marvel Scale"
+          },
+          {
+            "id": "STALPACA",
+            "species_id": "STALPACA",
+            "level": 50,
+            "moves": [
+              {
+                "id": "HIGHHORSEPOWER",
+                "name": "High Horsepower"
+              },
+              {
+                "id": "IRONHEAD",
+                "name": "Iron Head"
+              },
+              {
+                "id": "HELPINGHAND",
+                "name": "Helping Hand"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Female",
+            "ability_index": 0,
+            "item": "Metal Coat",
+            "nature": "IMPISH",
+            "ev": "126,0,126,0,0,3",
+            "name": "Stalpaca",
+            "types": [
+              "STEEL",
+              "NORMAL"
+            ],
+            "ability": "Steel Wool"
+          },
+          {
+            "id": "DRAGONITE",
+            "species_id": "DRAGONITE",
+            "level": 50,
+            "moves": [
+              {
+                "id": "TAILWIND",
+                "name": "Tailwind"
+              },
+              {
+                "id": "AIRSLASH",
+                "name": "Air Slash"
+              },
+              {
+                "id": "DRAGONPULSE",
+                "name": "Dragon Pulse"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Female",
+            "ability_index": 2,
+            "item": "Dragoninite",
+            "nature": "TIMID",
+            "ev": "3,0,0,126,126,0",
+            "name": "Dragonite (Azorian)",
+            "types": [
+              "DRAGON",
+              "PSYCHIC"
+            ],
+            "ability": "Multiscale",
+            "form_name": "Azorian"
+          }
+        ]
+      },
+      {
+        "version": "Doubles Hard",
+        "battle_type": "DoubleBattle",
+        "items": [
+          "Mega Ring"
+        ],
+        "pokemon": [
+          {
+            "id": "REGICE",
+            "species_id": "REGICE",
+            "level": 50,
+            "moves": [
+              {
+                "id": "ICEBEAM",
+                "name": "Ice Beam"
+              },
+              {
+                "id": "THUNDERBOLT",
+                "name": "Thunderbolt"
+              },
+              {
+                "id": "FOCUSBLAST",
+                "name": "Focus Blast"
+              },
+              {
+                "id": "ICYWIND",
+                "name": "Icy Wind"
+              }
+            ],
+            "ability_index": 0,
+            "item": "Assault Vest",
+            "nature": "MODEST",
+            "ev": "252,0,6,0,252,0",
+            "name": "Regice",
+            "types": [
+              "ICE"
+            ],
+            "ability": "Clear Body"
+          },
+          {
+            "id": "MILOTIC",
+            "species_id": "MILOTIC",
+            "level": 50,
+            "moves": [
+              {
+                "id": "SCALD",
+                "name": "Scald"
+              },
+              {
+                "id": "ICEBEAM",
+                "name": "Ice Beam"
+              },
+              {
+                "id": "RECOVER",
+                "name": "Recover"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Female",
+            "ability_index": 1,
+            "item": "Leftovers",
+            "nature": "BOLD",
+            "ev": "252,0,252,0,6,0",
+            "name": "Milotic",
+            "types": [
+              "WATER"
+            ],
+            "ability": "Competitive"
+          },
+          {
+            "id": "STALPACA",
+            "species_id": "STALPACA",
+            "level": 50,
+            "moves": [
+              {
+                "id": "BODYPRESS",
+                "name": "Body Press"
+              },
+              {
+                "id": "IRONHEAD",
+                "name": "Iron Head"
+              },
+              {
+                "id": "HELPINGHAND",
+                "name": "Helping Hand"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Female",
+            "ability_index": 0,
+            "item": "Chople Berry",
+            "nature": "IMPISH",
+            "ev": "252,0,252,0,0,6",
+            "name": "Stalpaca",
+            "types": [
+              "STEEL",
+              "NORMAL"
+            ],
+            "ability": "Steel Wool"
+          },
+          {
+            "id": "DRAGONITE",
+            "species_id": "DRAGONITE",
+            "level": 50,
+            "moves": [
+              {
+                "id": "TAILWIND",
+                "name": "Tailwind"
+              },
+              {
+                "id": "HURRICANE",
+                "name": "Hurricane"
+              },
+              {
+                "id": "DRAGONPULSE",
+                "name": "Dragon Pulse"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Female",
+            "ability_index": 2,
+            "item": "Dragoninite",
+            "nature": "TIMID",
+            "ev": "6,0,0,252,252,0",
+            "name": "Dragonite (Azorian)",
+            "types": [
+              "DRAGON",
+              "PSYCHIC"
+            ],
+            "ability": "Multiscale",
+            "form_name": "Azorian"
+          }
+        ]
+      }
+    ],
+    "facility": "Battle Factory"
+  },
+  {
+    "id": "DOJOBRAIN",
+    "trainer_class": "DOJOBRAIN",
+    "trainer_type": "DOJOBRAIN",
+    "name": "Gaius",
+    "image": "DOJOBRAIN.png",
+    "section": "frontier_brains",
+    "teams": [
+      {
+        "version": "Singles Easy",
+        "battle_type": "",
+        "items": [
+          "Mega Ring"
+        ],
+        "pokemon": [
+          {
+            "id": "POLITOED",
+            "species_id": "POLITOED",
+            "level": 50,
+            "moves": [
+              {
+                "id": "SURF",
+                "name": "Surf"
+              },
+              {
+                "id": "ICEBEAM",
+                "name": "Ice Beam"
+              },
+              {
+                "id": "EARTHPOWER",
+                "name": "Earth Power"
+              },
+              {
+                "id": "HYPNOSIS",
+                "name": "Hypnosis"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 2,
+            "item": "Mystic Water",
+            "nature": "BOLD",
+            "ev": "126,0,126,0,3,0",
+            "name": "Politoed",
+            "types": [
+              "WATER"
+            ],
+            "ability": "Drizzle"
+          },
+          {
+            "id": "BRAWNSOON",
+            "species_id": "BRAWNSOON",
+            "level": 50,
+            "moves": [
+              {
+                "id": "WATERFALL",
+                "name": "Waterfall"
+              },
+              {
+                "id": "ICEPUNCH",
+                "name": "Ice Punch"
+              },
+              {
+                "id": "BRICKBREAK",
+                "name": "Brick Break"
+              },
+              {
+                "id": "FLIPTURN",
+                "name": "Flip Turn"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 0,
+            "item": "Expert Belt",
+            "nature": "ADAMANT",
+            "ev": "3,126,0,126,0,0",
+            "name": "Brawnsoon",
+            "types": [
+              "WATER"
+            ],
+            "ability": "Storm Surge"
+          },
+          {
+            "id": "INCINEROAR",
+            "species_id": "INCINEROAR",
+            "level": 50,
+            "moves": [
+              {
+                "id": "DARKESTLARIAT",
+                "name": "Darkest Lariat"
+              },
+              {
+                "id": "FIREPUNCH",
+                "name": "Fire Punch"
+              },
+              {
+                "id": "DRAINPUNCH",
+                "name": "Drain Punch"
+              },
+              {
+                "id": "UTURN",
+                "name": "U-turn"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 2,
+            "item": "Sitrus Berry",
+            "nature": "ADAMANT",
+            "ev": "126,126,0,0,0,3",
+            "name": "Incineroar",
+            "types": [
+              "FIRE",
+              "DARK"
+            ],
+            "ability": "Intimidate"
+          },
+          {
+            "id": "TITANIMAAM",
+            "species_id": "TITANIMAAM",
+            "level": 50,
+            "moves": [
+              {
+                "id": "MOONBLAST",
+                "name": "Moonblast"
+              },
+              {
+                "id": "FLASHCANNON",
+                "name": "Flash Cannon"
+              },
+              {
+                "id": "EARTHPOWER",
+                "name": "Earth Power"
+              },
+              {
+                "id": "LIGHTSCREEN",
+                "name": "Light Screen"
+              }
+            ],
+            "gender": "Female",
+            "ability_index": 2,
+            "item": "Leftovers",
+            "nature": "TIMID",
+            "ev": "3,0,0,126,126,0",
+            "name": "Titanimaam",
+            "types": [
+              "FAIRY",
+              "STEEL"
+            ],
+            "ability": "Adaptability"
+          },
+          {
+            "id": "REGIDRAGO",
+            "species_id": "REGIDRAGO",
+            "level": 50,
+            "moves": [
+              {
+                "id": "DRAGONDANCE",
+                "name": "Dragon Dance"
+              },
+              {
+                "id": "OUTRAGE",
+                "name": "Outrage"
+              },
+              {
+                "id": "THUNDERFANG",
+                "name": "Thunder Fang"
+              },
+              {
+                "id": "EARTHQUAKE",
+                "name": "Earthquake"
+              }
+            ],
+            "ability_index": 0,
+            "item": "Dragon Fang",
+            "nature": "TIMID",
+            "ev": "3,0,0,126,126,0",
+            "name": "Regidrago",
+            "types": [
+              "DRAGON"
+            ],
+            "ability": "Dragon's Maw"
+          },
+          {
+            "id": "HAWLUCHA",
+            "species_id": "HAWLUCHA",
+            "level": 50,
+            "moves": [
+              {
+                "id": "HIGHJUMPKICK",
+                "name": "High Jump Kick"
+              },
+              {
+                "id": "DUALWINGBEAT",
+                "name": "Dual Wingbeat"
+              },
+              {
+                "id": "STONEEDGE",
+                "name": "Stone Edge"
+              },
+              {
+                "id": "UTURN",
+                "name": "U-turn"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 2,
+            "item": "Hawluchanite",
+            "nature": "ADAMANT",
+            "ev": "3,126,0,126,0,0",
+            "name": "Hawlucha",
+            "types": [
+              "FIGHTING",
+              "FLYING"
+            ],
+            "ability": "Mold Breaker"
+          }
+        ]
+      },
+      {
+        "version": "Singles Hard",
+        "battle_type": "",
+        "items": [
+          "Mega Ring"
+        ],
+        "pokemon": [
+          {
+            "id": "POLITOED",
+            "species_id": "POLITOED",
+            "level": 50,
+            "moves": [
+              {
+                "id": "WEATHERBALL",
+                "name": "Weather Ball"
+              },
+              {
+                "id": "ICEBEAM",
+                "name": "Ice Beam"
+              },
+              {
+                "id": "EARTHPOWER",
+                "name": "Earth Power"
+              },
+              {
+                "id": "ENCORE",
+                "name": "Encore"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 2,
+            "item": "Damp Rock",
+            "nature": "BOLD",
+            "ev": "252,0,252,0,6,0",
+            "name": "Politoed",
+            "types": [
+              "WATER"
+            ],
+            "ability": "Drizzle"
+          },
+          {
+            "id": "BRAWNSOON",
+            "species_id": "BRAWNSOON",
+            "level": 50,
+            "moves": [
+              {
+                "id": "LIQUIDATION",
+                "name": "Liquidation"
+              },
+              {
+                "id": "ICEPUNCH",
+                "name": "Ice Punch"
+              },
+              {
+                "id": "KNOCKOFF",
+                "name": "Knock Off"
+              },
+              {
+                "id": "FLIPTURN",
+                "name": "Flip Turn"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 0,
+            "item": "Leftovers",
+            "nature": "ADAMANT",
+            "ev": "6,252,0,252,0,0",
+            "name": "Brawnsoon",
+            "types": [
+              "WATER"
+            ],
+            "ability": "Storm Surge"
+          },
+          {
+            "id": "INCINEROAR",
+            "species_id": "INCINEROAR",
+            "level": 50,
+            "moves": [
+              {
+                "id": "DARKESTLARIAT",
+                "name": "Darkest Lariat"
+              },
+              {
+                "id": "FLAREBLITZ",
+                "name": "Flare Blitz"
+              },
+              {
+                "id": "DRAINPUNCH",
+                "name": "Drain Punch"
+              },
+              {
+                "id": "UTURN",
+                "name": "U-turn"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 2,
+            "item": "Assault Vest",
+            "nature": "ADAMANT",
+            "ev": "252,252,0,0,0,6",
+            "name": "Incineroar",
+            "types": [
+              "FIRE",
+              "DARK"
+            ],
+            "ability": "Intimidate"
+          },
+          {
+            "id": "TITANIMAAM",
+            "species_id": "TITANIMAAM",
+            "level": 50,
+            "moves": [
+              {
+                "id": "CALMMIND",
+                "name": "Calm Mind"
+              },
+              {
+                "id": "MOONBLAST",
+                "name": "Moonblast"
+              },
+              {
+                "id": "FLASHCANNON",
+                "name": "Flash Cannon"
+              },
+              {
+                "id": "EARTHPOWER",
+                "name": "Earth Power"
+              }
+            ],
+            "gender": "Female",
+            "ability_index": 2,
+            "item": "Life Orb",
+            "nature": "TIMID",
+            "ev": "6,0,0,252,252,0",
+            "name": "Titanimaam",
+            "types": [
+              "FAIRY",
+              "STEEL"
+            ],
+            "ability": "Adaptability"
+          },
+          {
+            "id": "REGIDRAGO",
+            "species_id": "REGIDRAGO",
+            "level": 50,
+            "moves": [
+              {
+                "id": "DRAGONDANCE",
+                "name": "Dragon Dance"
+              },
+              {
+                "id": "OUTRAGE",
+                "name": "Outrage"
+              },
+              {
+                "id": "THUNDERFANG",
+                "name": "Thunder Fang"
+              },
+              {
+                "id": "SUBSTITUTE",
+                "name": "Substitute"
+              }
+            ],
+            "ability_index": 0,
+            "item": "Sitrus Berry",
+            "nature": "TIMID",
+            "ev": "6,0,0,252,252,0",
+            "name": "Regidrago",
+            "types": [
+              "DRAGON"
+            ],
+            "ability": "Dragon's Maw"
+          },
+          {
+            "id": "HAWLUCHA",
+            "species_id": "HAWLUCHA",
+            "level": 50,
+            "moves": [
+              {
+                "id": "SWORDSDANCE",
+                "name": "Swords Dance"
+              },
+              {
+                "id": "HIGHJUMPKICK",
+                "name": "High Jump Kick"
+              },
+              {
+                "id": "BRAVEBIRD",
+                "name": "Brave Bird"
+              },
+              {
+                "id": "STONEEDGE",
+                "name": "Stone Edge"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 2,
+            "item": "Hawluchanite",
+            "nature": "ADAMANT",
+            "ev": "6,252,0,252,0,0",
+            "name": "Hawlucha",
+            "types": [
+              "FIGHTING",
+              "FLYING"
+            ],
+            "ability": "Mold Breaker"
+          }
+        ]
+      },
+      {
+        "version": "Doubles Easy",
+        "battle_type": "DoubleBattle",
+        "items": [
+          "Mega Ring"
+        ],
+        "pokemon": [
+          {
+            "id": "POLITOED",
+            "species_id": "POLITOED",
+            "level": 50,
+            "moves": [
+              {
+                "id": "MUDDYWATER",
+                "name": "Muddy Water"
+              },
+              {
+                "id": "ICEBEAM",
+                "name": "Ice Beam"
+              },
+              {
+                "id": "HELPINGHAND",
+                "name": "Helping Hand"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 2,
+            "item": "Mystic Water",
+            "nature": "BOLD",
+            "ev": "126,0,126,0,3,0",
+            "name": "Politoed",
+            "types": [
+              "WATER"
+            ],
+            "ability": "Drizzle"
+          },
+          {
+            "id": "BRAWNSOON",
+            "species_id": "BRAWNSOON",
+            "level": 50,
+            "moves": [
+              {
+                "id": "WATERFALL",
+                "name": "Waterfall"
+              },
+              {
+                "id": "ICEPUNCH",
+                "name": "Ice Punch"
+              },
+              {
+                "id": "BRICKBREAK",
+                "name": "Brick Break"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 0,
+            "item": "Leftovers",
+            "nature": "ADAMANT",
+            "ev": "3,126,0,126,0,0",
+            "name": "Brawnsoon",
+            "types": [
+              "WATER"
+            ],
+            "ability": "Storm Surge"
+          },
+          {
+            "id": "INCINEROAR",
+            "species_id": "INCINEROAR",
+            "level": 50,
+            "moves": [
+              {
+                "id": "DARKESTLARIAT",
+                "name": "Darkest Lariat"
+              },
+              {
+                "id": "FLAREBLITZ",
+                "name": "Flare Blitz"
+              },
+              {
+                "id": "FAKEOUT",
+                "name": "Fake Out"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 2,
+            "item": "Sitrus Berry",
+            "nature": "CAREFUL",
+            "ev": "126,0,126,0,0,3",
+            "name": "Incineroar",
+            "types": [
+              "FIRE",
+              "DARK"
+            ],
+            "ability": "Intimidate"
+          },
+          {
+            "id": "TITANIMAAM",
+            "species_id": "TITANIMAAM",
+            "level": 50,
+            "moves": [
+              {
+                "id": "DAZZLINGGLEAM",
+                "name": "Dazzling Gleam"
+              },
+              {
+                "id": "FLASHCANNON",
+                "name": "Flash Cannon"
+              },
+              {
+                "id": "LIGHTSCREEN",
+                "name": "Light Screen"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Female",
+            "ability_index": 2,
+            "item": "Expert Belt",
+            "nature": "TIMID",
+            "ev": "3,0,0,126,126,0",
+            "name": "Titanimaam",
+            "types": [
+              "FAIRY",
+              "STEEL"
+            ],
+            "ability": "Adaptability"
+          },
+          {
+            "id": "REGIDRAGO",
+            "species_id": "REGIDRAGO",
+            "level": 50,
+            "moves": [
+              {
+                "id": "DRAGONENERGY",
+                "name": "Dragon Energy"
+              },
+              {
+                "id": "DRAGONPULSE",
+                "name": "Dragon Pulse"
+              },
+              {
+                "id": "FIREFANG",
+                "name": "Fire Fang"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "ability_index": 0,
+            "item": "Dragon Fang",
+            "nature": "TIMID",
+            "ev": "3,0,0,126,126,0",
+            "name": "Regidrago",
+            "types": [
+              "DRAGON"
+            ],
+            "ability": "Dragon's Maw"
+          },
+          {
+            "id": "HAWLUCHA",
+            "species_id": "HAWLUCHA",
+            "level": 50,
+            "moves": [
+              {
+                "id": "HIGHJUMPKICK",
+                "name": "High Jump Kick"
+              },
+              {
+                "id": "DUALWINGBEAT",
+                "name": "Dual Wingbeat"
+              },
+              {
+                "id": "ROCKSLIDE",
+                "name": "Rock Slide"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 2,
+            "item": "Hawluchanite",
+            "nature": "ADAMANT",
+            "ev": "3,126,0,126,0,0",
+            "name": "Hawlucha",
+            "types": [
+              "FIGHTING",
+              "FLYING"
+            ],
+            "ability": "Mold Breaker"
+          }
+        ]
+      },
+      {
+        "version": "Doubles Hard",
+        "battle_type": "DoubleBattle",
+        "items": [
+          "Mega Ring"
+        ],
+        "pokemon": [
+          {
+            "id": "POLITOED",
+            "species_id": "POLITOED",
+            "level": 50,
+            "moves": [
+              {
+                "id": "WEATHERBALL",
+                "name": "Weather Ball"
+              },
+              {
+                "id": "ICYWIND",
+                "name": "Icy Wind"
+              },
+              {
+                "id": "HELPINGHAND",
+                "name": "Helping Hand"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 2,
+            "item": "Damp Rock",
+            "nature": "BOLD",
+            "ev": "252,0,252,0,6,0",
+            "name": "Politoed",
+            "types": [
+              "WATER"
+            ],
+            "ability": "Drizzle"
+          },
+          {
+            "id": "BRAWNSOON",
+            "species_id": "BRAWNSOON",
+            "level": 50,
+            "moves": [
+              {
+                "id": "LIQUIDATION",
+                "name": "Liquidation"
+              },
+              {
+                "id": "ICEPUNCH",
+                "name": "Ice Punch"
+              },
+              {
+                "id": "KNOCKOFF",
+                "name": "Knock Off"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 0,
+            "item": "Leftovers",
+            "nature": "ADAMANT",
+            "ev": "6,252,0,252,0,0",
+            "name": "Brawnsoon",
+            "types": [
+              "WATER"
+            ],
+            "ability": "Storm Surge"
+          },
+          {
+            "id": "INCINEROAR",
+            "species_id": "INCINEROAR",
+            "level": 50,
+            "moves": [
+              {
+                "id": "FLAREBLITZ",
+                "name": "Flare Blitz"
+              },
+              {
+                "id": "PARTINGSHOT",
+                "name": "Parting Shot"
+              },
+              {
+                "id": "FAKEOUT",
+                "name": "Fake Out"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 2,
+            "item": "Sitrus Berry",
+            "nature": "CAREFUL",
+            "ev": "252,0,252,6,0,0",
+            "name": "Incineroar",
+            "types": [
+              "FIRE",
+              "DARK"
+            ],
+            "ability": "Intimidate"
+          },
+          {
+            "id": "TITANIMAAM",
+            "species_id": "TITANIMAAM",
+            "level": 50,
+            "moves": [
+              {
+                "id": "DAZZLINGGLEAM",
+                "name": "Dazzling Gleam"
+              },
+              {
+                "id": "FLASHCANNON",
+                "name": "Flash Cannon"
+              },
+              {
+                "id": "EARTHPOWER",
+                "name": "Earth Power"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Female",
+            "ability_index": 2,
+            "item": "Life Orb",
+            "nature": "TIMID",
+            "ev": "6,0,0,252,252,0",
+            "name": "Titanimaam",
+            "types": [
+              "FAIRY",
+              "STEEL"
+            ],
+            "ability": "Adaptability"
+          },
+          {
+            "id": "REGIDRAGO",
+            "species_id": "REGIDRAGO",
+            "level": 50,
+            "moves": [
+              {
+                "id": "DRAGONENERGY",
+                "name": "Dragon Energy"
+              },
+              {
+                "id": "DRACOMETEOR",
+                "name": "Draco Meteor"
+              },
+              {
+                "id": "FIREFANG",
+                "name": "Fire Fang"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "ability_index": 0,
+            "item": "Dragon Fang",
+            "nature": "NAIVE",
+            "ev": "6,0,0,252,252,0",
+            "name": "Regidrago",
+            "types": [
+              "DRAGON"
+            ],
+            "ability": "Dragon's Maw"
+          },
+          {
+            "id": "HAWLUCHA",
+            "species_id": "HAWLUCHA",
+            "level": 50,
+            "moves": [
+              {
+                "id": "HIGHJUMPKICK",
+                "name": "High Jump Kick"
+              },
+              {
+                "id": "BRAVEBIRD",
+                "name": "Brave Bird"
+              },
+              {
+                "id": "ROCKSLIDE",
+                "name": "Rock Slide"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 2,
+            "item": "Hawluchanite",
+            "nature": "ADAMANT",
+            "ev": "6,252,0,252,0,0",
+            "name": "Hawlucha",
+            "types": [
+              "FIGHTING",
+              "FLYING"
+            ],
+            "ability": "Mold Breaker"
+          }
+        ]
+      }
+    ],
+    "facility": "Battle Dojo"
+  },
+  {
+    "id": "LABYRINTHBRAIN",
+    "trainer_class": "LABYRINTHBRAIN",
+    "trainer_type": "LABYRINTHBRAIN",
+    "name": "Daedric",
+    "image": "LABYRINTHBRAIN.png",
+    "section": "frontier_brains",
+    "teams": [
+      {
+        "version": "Singles Easy",
+        "battle_type": "",
+        "items": [
+          "Mega Ring"
+        ],
+        "pokemon": [
+          {
+            "id": "TYRANITAR",
+            "species_id": "TYRANITAR",
+            "level": 50,
+            "moves": [
+              {
+                "id": "STEALTHROCK",
+                "name": "Stealth Rock"
+              },
+              {
+                "id": "ROCKSLIDE",
+                "name": "Rock Slide"
+              },
+              {
+                "id": "CRUNCH",
+                "name": "Crunch"
+              },
+              {
+                "id": "EARTHQUAKE",
+                "name": "Earthquake"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 0,
+            "item": "Smooth Rock",
+            "nature": "ADAMANT",
+            "ev": "126,126,0,0,0,3",
+            "name": "Tyranitar",
+            "types": [
+              "ROCK",
+              "DARK"
+            ],
+            "ability": "Sand Stream"
+          },
+          {
+            "id": "GLISCOR",
+            "species_id": "GLISCOR",
+            "level": 50,
+            "moves": [
+              {
+                "id": "EARTHQUAKE",
+                "name": "Earthquake"
+              },
+              {
+                "id": "KNOCKOFF",
+                "name": "Knock Off"
+              },
+              {
+                "id": "TOXIC",
+                "name": "Toxic"
+              },
+              {
+                "id": "UTURN",
+                "name": "U-turn"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 0,
+            "item": "Yache Berry",
+            "nature": "IMPISH",
+            "ev": "126,0,126,3,0,0",
+            "name": "Gliscor",
+            "types": [
+              "GROUND",
+              "FLYING"
+            ],
+            "ability": "Hyper Cutter"
+          },
+          {
+            "id": "HOREBURN",
+            "species_id": "HOREBURN",
+            "level": 50,
+            "moves": [
+              {
+                "id": "FLAMETHROWER",
+                "name": "Flamethrower"
+              },
+              {
+                "id": "GIGADRAIN",
+                "name": "Giga Drain"
+              },
+              {
+                "id": "WILLOWISP",
+                "name": "Will-O-Wisp"
+              },
+              {
+                "id": "SYNTHESIS",
+                "name": "Synthesis"
+              }
+            ],
+            "ability_index": 0,
+            "item": "Rocky Helmet",
+            "nature": "BOLD",
+            "ev": "126,0,126,0,3,0",
+            "name": "Horeburn",
+            "types": [
+              "GRASS",
+              "FIRE"
+            ],
+            "ability": "Flame Body"
+          },
+          {
+            "id": "REGISTEEL",
+            "species_id": "REGISTEEL",
+            "level": 50,
+            "moves": [
+              {
+                "id": "IRONDEFENSE",
+                "name": "Iron Defense"
+              },
+              {
+                "id": "BODYPRESS",
+                "name": "Body Press"
+              },
+              {
+                "id": "IRONHEAD",
+                "name": "Iron Head"
+              },
+              {
+                "id": "THUNDERWAVE",
+                "name": "Thunder Wave"
+              }
+            ],
+            "ability_index": 0,
+            "item": "Sitrus Berry",
+            "nature": "CAREFUL",
+            "ev": "126,0,3,0,0,126",
+            "name": "Registeel",
+            "types": [
+              "STEEL"
+            ],
+            "ability": "Clear Body"
+          },
+          {
+            "id": "TREENUKI",
+            "species_id": "TREENUKI",
+            "level": 50,
+            "moves": [
+              {
+                "id": "PSYCHIC",
+                "name": "Psychic"
+              },
+              {
+                "id": "ENERGYBALL",
+                "name": "Energy Ball"
+              },
+              {
+                "id": "DAZZLINGGLEAM",
+                "name": "Dazzling Gleam"
+              },
+              {
+                "id": "SHADOWBALL",
+                "name": "Shadow Ball"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 2,
+            "item": "Twisted Spoon",
+            "nature": "TIMID",
+            "ev": "3,0,0,126,126,0",
+            "name": "Treenuki",
+            "types": [
+              "GRASS",
+              "PSYCHIC"
+            ],
+            "ability": "Psychic Surge"
+          },
+          {
+            "id": "RAICHU",
+            "species_id": "RAICHU",
+            "level": 50,
+            "moves": [
+              {
+                "id": "THUNDER",
+                "name": "Thunder"
+              },
+              {
+                "id": "FOCUSBLAST",
+                "name": "Focus Blast"
+              },
+              {
+                "id": "GRASSKNOT",
+                "name": "Grass Knot"
+              },
+              {
+                "id": "VOLTSWITCH",
+                "name": "Volt Switch"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 2,
+            "item": "Raichunite Y",
+            "nature": "TIMID",
+            "ev": "3,0,0,126,126,0",
+            "name": "Raichu",
+            "types": [
+              "ELECTRIC"
+            ],
+            "ability": "Lightning Rod"
+          }
+        ]
+      },
+      {
+        "version": "Singles Hard",
+        "battle_type": "",
+        "items": [
+          "Mega Ring"
+        ],
+        "pokemon": [
+          {
+            "id": "TYRANITAR",
+            "species_id": "TYRANITAR",
+            "level": 50,
+            "moves": [
+              {
+                "id": "STEALTHROCK",
+                "name": "Stealth Rock"
+              },
+              {
+                "id": "STONEEDGE",
+                "name": "Stone Edge"
+              },
+              {
+                "id": "CRUNCH",
+                "name": "Crunch"
+              },
+              {
+                "id": "EARTHQUAKE",
+                "name": "Earthquake"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 0,
+            "item": "Chople Berry",
+            "nature": "ADAMANT",
+            "ev": "252,252,0,0,0,6",
+            "name": "Tyranitar",
+            "types": [
+              "ROCK",
+              "DARK"
+            ],
+            "ability": "Sand Stream"
+          },
+          {
+            "id": "GLISCOR",
+            "species_id": "GLISCOR",
+            "level": 50,
+            "moves": [
+              {
+                "id": "EARTHQUAKE",
+                "name": "Earthquake"
+              },
+              {
+                "id": "KNOCKOFF",
+                "name": "Knock Off"
+              },
+              {
+                "id": "TOXIC",
+                "name": "Toxic"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 2,
+            "item": "Toxic Orb",
+            "nature": "IMPISH",
+            "ev": "252,0,252,6,0,0",
+            "name": "Gliscor",
+            "types": [
+              "GROUND",
+              "FLYING"
+            ],
+            "ability": "Poison Heal"
+          },
+          {
+            "id": "HOREBURN",
+            "species_id": "HOREBURN",
+            "level": 50,
+            "moves": [
+              {
+                "id": "FLAMETHROWER",
+                "name": "Flamethrower"
+              },
+              {
+                "id": "GIGADRAIN",
+                "name": "Giga Drain"
+              },
+              {
+                "id": "WILLOWISP",
+                "name": "Will-O-Wisp"
+              },
+              {
+                "id": "STRENGTHSAP",
+                "name": "Strength Sap"
+              }
+            ],
+            "ability_index": 0,
+            "item": "Rocky Helmet",
+            "nature": "BOLD",
+            "ev": "252,0,252,0,6,0",
+            "name": "Horeburn",
+            "types": [
+              "GRASS",
+              "FIRE"
+            ],
+            "ability": "Flame Body"
+          },
+          {
+            "id": "REGISTEEL",
+            "species_id": "REGISTEEL",
+            "level": 50,
+            "moves": [
+              {
+                "id": "IRONDEFENSE",
+                "name": "Iron Defense"
+              },
+              {
+                "id": "BODYPRESS",
+                "name": "Body Press"
+              },
+              {
+                "id": "IRONHEAD",
+                "name": "Iron Head"
+              },
+              {
+                "id": "REST",
+                "name": "Rest"
+              }
+            ],
+            "ability_index": 0,
+            "item": "Leftovers",
+            "nature": "CAREFUL",
+            "ev": "252,0,6,0,0,252",
+            "name": "Registeel",
+            "types": [
+              "STEEL"
+            ],
+            "ability": "Clear Body"
+          },
+          {
+            "id": "TREENUKI",
+            "species_id": "TREENUKI",
+            "level": 50,
+            "moves": [
+              {
+                "id": "EXPANDINGFORCE",
+                "name": "Expanding Force"
+              },
+              {
+                "id": "ENERGYBALL",
+                "name": "Energy Ball"
+              },
+              {
+                "id": "FOCUSBLAST",
+                "name": "Focus Blast"
+              },
+              {
+                "id": "SHADOWBALL",
+                "name": "Shadow Ball"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 2,
+            "item": "Terrain Extender",
+            "nature": "TIMID",
+            "ev": "6,0,0,252,252,0",
+            "name": "Treenuki",
+            "types": [
+              "GRASS",
+              "PSYCHIC"
+            ],
+            "ability": "Psychic Surge"
+          },
+          {
+            "id": "RAICHU",
+            "species_id": "RAICHU",
+            "level": 50,
+            "moves": [
+              {
+                "id": "NASTYPLOT",
+                "name": "Nasty Plot"
+              },
+              {
+                "id": "THUNDER",
+                "name": "Thunder"
+              },
+              {
+                "id": "FOCUSBLAST",
+                "name": "Focus Blast"
+              },
+              {
+                "id": "SURF",
+                "name": "Surf"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 2,
+            "item": "Raichunite Y",
+            "nature": "TIMID",
+            "ev": "6,0,0,252,252,0",
+            "name": "Raichu",
+            "types": [
+              "ELECTRIC"
+            ],
+            "ability": "Lightning Rod"
+          }
+        ]
+      },
+      {
+        "version": "Doubles Easy",
+        "battle_type": "DoubleBattle",
+        "items": [
+          "Mega Ring"
+        ],
+        "pokemon": [
+          {
+            "id": "TYRANITAR",
+            "species_id": "TYRANITAR",
+            "level": 50,
+            "moves": [
+              {
+                "id": "ROCKSLIDE",
+                "name": "Rock Slide"
+              },
+              {
+                "id": "CRUNCH",
+                "name": "Crunch"
+              },
+              {
+                "id": "STOMPINGTANTRUM",
+                "name": "Stomping Tantrum"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 0,
+            "item": "Smooth Rock",
+            "nature": "ADAMANT",
+            "ev": "126,126,0,0,0,3",
+            "name": "Tyranitar",
+            "types": [
+              "ROCK",
+              "DARK"
+            ],
+            "ability": "Sand Stream"
+          },
+          {
+            "id": "GLISCOR",
+            "species_id": "GLISCOR",
+            "level": 50,
+            "moves": [
+              {
+                "id": "TAILWIND",
+                "name": "Tailwind"
+              },
+              {
+                "id": "HIGHHORSEPOWER",
+                "name": "High Horsepower"
+              },
+              {
+                "id": "XSCISSOR",
+                "name": "X-Scissor"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 0,
+            "item": "Yache Berry",
+            "nature": "IMPISH",
+            "ev": "126,0,126,3,0,0",
+            "name": "Gliscor",
+            "types": [
+              "GROUND",
+              "FLYING"
+            ],
+            "ability": "Hyper Cutter"
+          },
+          {
+            "id": "HOREBURN",
+            "species_id": "HOREBURN",
+            "level": 50,
+            "moves": [
+              {
+                "id": "FLAMETHROWER",
+                "name": "Flamethrower"
+              },
+              {
+                "id": "GIGADRAIN",
+                "name": "Giga Drain"
+              },
+              {
+                "id": "WILLOWISP",
+                "name": "Will-O-Wisp"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "ability_index": 0,
+            "item": "Rocky Helmet",
+            "nature": "BOLD",
+            "ev": "126,0,126,0,3,0",
+            "name": "Horeburn",
+            "types": [
+              "GRASS",
+              "FIRE"
+            ],
+            "ability": "Flame Body"
+          },
+          {
+            "id": "REGISTEEL",
+            "species_id": "REGISTEEL",
+            "level": 50,
+            "moves": [
+              {
+                "id": "IRONHEAD",
+                "name": "Iron Head"
+              },
+              {
+                "id": "BODYPRESS",
+                "name": "Body Press"
+              },
+              {
+                "id": "ROCKSLIDE",
+                "name": "Rock Slide"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "ability_index": 0,
+            "item": "Sitrus Berry",
+            "nature": "CAREFUL",
+            "ev": "126,0,3,0,0,126",
+            "name": "Registeel",
+            "types": [
+              "STEEL"
+            ],
+            "ability": "Clear Body"
+          },
+          {
+            "id": "TREENUKI",
+            "species_id": "TREENUKI",
+            "level": 50,
+            "moves": [
+              {
+                "id": "PSYCHIC",
+                "name": "Psychic"
+              },
+              {
+                "id": "ENERGYBALL",
+                "name": "Energy Ball"
+              },
+              {
+                "id": "DAZZLINGGLEAM",
+                "name": "Dazzling Gleam"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 2,
+            "item": "Twisted Spoon",
+            "nature": "TIMID",
+            "ev": "3,0,0,126,126,0",
+            "name": "Treenuki",
+            "types": [
+              "GRASS",
+              "PSYCHIC"
+            ],
+            "ability": "Psychic Surge"
+          },
+          {
+            "id": "RAICHU",
+            "species_id": "RAICHU",
+            "level": 50,
+            "moves": [
+              {
+                "id": "THUNDER",
+                "name": "Thunder"
+              },
+              {
+                "id": "GRASSKNOT",
+                "name": "Grass Knot"
+              },
+              {
+                "id": "ELECTROWEB",
+                "name": "Electroweb"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 2,
+            "item": "Raichunite Y",
+            "nature": "TIMID",
+            "ev": "3,0,0,126,126,0",
+            "name": "Raichu",
+            "types": [
+              "ELECTRIC"
+            ],
+            "ability": "Lightning Rod"
+          }
+        ]
+      },
+      {
+        "version": "Doubles Hard",
+        "battle_type": "DoubleBattle",
+        "items": [
+          "Mega Ring"
+        ],
+        "pokemon": [
+          {
+            "id": "TYRANITAR",
+            "species_id": "TYRANITAR",
+            "level": 50,
+            "moves": [
+              {
+                "id": "ROCKSLIDE",
+                "name": "Rock Slide"
+              },
+              {
+                "id": "CRUNCH",
+                "name": "Crunch"
+              },
+              {
+                "id": "HIGHHORSEPOWER",
+                "name": "High Horsepower"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 0,
+            "item": "Chople Berry",
+            "nature": "ADAMANT",
+            "ev": "252,252,0,0,0,6",
+            "name": "Tyranitar",
+            "types": [
+              "ROCK",
+              "DARK"
+            ],
+            "ability": "Sand Stream"
+          },
+          {
+            "id": "GLISCOR",
+            "species_id": "GLISCOR",
+            "level": 50,
+            "moves": [
+              {
+                "id": "TAILWIND",
+                "name": "Tailwind"
+              },
+              {
+                "id": "HIGHHORSEPOWER",
+                "name": "High Horsepower"
+              },
+              {
+                "id": "KNOCKOFF",
+                "name": "Knock Off"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 2,
+            "item": "Toxic Orb",
+            "nature": "IMPISH",
+            "ev": "252,0,252,6,0,0",
+            "name": "Gliscor",
+            "types": [
+              "GROUND",
+              "FLYING"
+            ],
+            "ability": "Poison Heal"
+          },
+          {
+            "id": "HOREBURN",
+            "species_id": "HOREBURN",
+            "level": 50,
+            "moves": [
+              {
+                "id": "HEATWAVE",
+                "name": "Heat Wave"
+              },
+              {
+                "id": "GIGADRAIN",
+                "name": "Giga Drain"
+              },
+              {
+                "id": "GUIDINGFLAME",
+                "name": "Guiding Flame"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "ability_index": 0,
+            "item": "Rocky Helmet",
+            "nature": "BOLD",
+            "ev": "252,0,252,0,6,0",
+            "name": "Horeburn",
+            "types": [
+              "GRASS",
+              "FIRE"
+            ],
+            "ability": "Flame Body"
+          },
+          {
+            "id": "REGISTEEL",
+            "species_id": "REGISTEEL",
+            "level": 50,
+            "moves": [
+              {
+                "id": "IRONHEAD",
+                "name": "Iron Head"
+              },
+              {
+                "id": "BODYPRESS",
+                "name": "Body Press"
+              },
+              {
+                "id": "THUNDERWAVE",
+                "name": "Thunder Wave"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "ability_index": 0,
+            "item": "Leftovers",
+            "nature": "CAREFUL",
+            "ev": "252,0,6,0,0,252",
+            "name": "Registeel",
+            "types": [
+              "STEEL"
+            ],
+            "ability": "Clear Body"
+          },
+          {
+            "id": "TREENUKI",
+            "species_id": "TREENUKI",
+            "level": 50,
+            "moves": [
+              {
+                "id": "EXPANDINGFORCE",
+                "name": "Expanding Force"
+              },
+              {
+                "id": "ENERGYBALL",
+                "name": "Energy Ball"
+              },
+              {
+                "id": "FOCUSBLAST",
+                "name": "Focus Blast"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 2,
+            "item": "Terrain Extender",
+            "nature": "TIMID",
+            "ev": "6,0,0,252,252,0",
+            "name": "Treenuki",
+            "types": [
+              "GRASS",
+              "PSYCHIC"
+            ],
+            "ability": "Psychic Surge"
+          },
+          {
+            "id": "RAICHU",
+            "species_id": "RAICHU",
+            "level": 50,
+            "moves": [
+              {
+                "id": "THUNDER",
+                "name": "Thunder"
+              },
+              {
+                "id": "FOCUSBLAST",
+                "name": "Focus Blast"
+              },
+              {
+                "id": "GRASSKNOT",
+                "name": "Grass Knot"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 2,
+            "item": "Raichunite Y",
+            "nature": "TIMID",
+            "ev": "6,0,0,252,252,0",
+            "name": "Raichu",
+            "types": [
+              "ELECTRIC"
+            ],
+            "ability": "Lightning Rod"
+          }
+        ]
+      }
+    ],
+    "facility": "Battle Labyrinth"
+  },
+  {
+    "id": "THEATREBRAIN",
+    "trainer_class": "THEATREBRAIN",
+    "trainer_type": "THEATREBRAIN",
+    "name": "Tyche",
+    "image": "THEATREBRAIN.png",
+    "section": "frontier_brains",
+    "teams": [
+      {
+        "version": "Singles Easy",
+        "battle_type": "",
+        "items": [
+          "Mega Ring"
+        ],
+        "pokemon": [
+          {
+            "id": "REGIELEKI",
+            "species_id": "REGIELEKI",
+            "level": 50,
+            "moves": [
+              {
+                "id": "LIGHTSCREEN",
+                "name": "Light Screen"
+              },
+              {
+                "id": "REFLECT",
+                "name": "Reflect"
+              },
+              {
+                "id": "THUNDERCAGE",
+                "name": "Thunder Cage"
+              },
+              {
+                "id": "VOLTSWITCH",
+                "name": "Volt Switch"
+              }
+            ],
+            "ability_index": 0,
+            "item": "Magnet",
+            "nature": "TIMID",
+            "ev": "3,0,0,126,126,0",
+            "name": "Regieleki",
+            "types": [
+              "ELECTRIC"
+            ],
+            "ability": "Transistor"
+          },
+          {
+            "id": "NAIPHORIA",
+            "species_id": "NAIPHORIA",
+            "level": 50,
+            "moves": [
+              {
+                "id": "MOONBLAST",
+                "name": "Moonblast"
+              },
+              {
+                "id": "FLOWINGDANCE",
+                "name": "Flowing Dance"
+              },
+              {
+                "id": "ICEBEAM",
+                "name": "Ice Beam"
+              },
+              {
+                "id": "LIFEDEW",
+                "name": "Life Dew"
+              }
+            ],
+            "gender": "Female",
+            "ability_index": 2,
+            "item": "Sitrus Berry",
+            "nature": "BOLD",
+            "ev": "126,0,126,0,0,3",
+            "name": "Naiphoria",
+            "types": [
+              "WATER",
+              "FAIRY"
+            ],
+            "ability": "Natural Cure"
+          },
+          {
+            "id": "DELPHOX",
+            "species_id": "DELPHOX",
+            "level": 50,
+            "moves": [
+              {
+                "id": "CALMMIND",
+                "name": "Calm Mind"
+              },
+              {
+                "id": "MYSTICALFIRE",
+                "name": "Mystical Fire"
+              },
+              {
+                "id": "PSYSHOCK",
+                "name": "Psyshock"
+              },
+              {
+                "id": "DAZZLINGGLEAM",
+                "name": "Dazzling Gleam"
+              }
+            ],
+            "gender": "Female",
+            "ability_index": 0,
+            "item": "Delphoxite",
+            "nature": "TIMID",
+            "ev": "3,0,0,126,126,0",
+            "name": "Delphox",
+            "types": [
+              "FIRE",
+              "PSYCHIC"
+            ],
+            "ability": "Blaze"
+          }
+        ]
+      },
+      {
+        "version": "Singles Hard",
+        "battle_type": "",
+        "items": [
+          "Mega Ring"
+        ],
+        "pokemon": [
+          {
+            "id": "REGIELEKI",
+            "species_id": "REGIELEKI",
+            "level": 50,
+            "moves": [
+              {
+                "id": "LIGHTSCREEN",
+                "name": "Light Screen"
+              },
+              {
+                "id": "REFLECT",
+                "name": "Reflect"
+              },
+              {
+                "id": "THUNDERBOLT",
+                "name": "Thunderbolt"
+              },
+              {
+                "id": "VOLTSWITCH",
+                "name": "Volt Switch"
+              }
+            ],
+            "ability_index": 0,
+            "item": "Light Clay",
+            "nature": "TIMID",
+            "ev": "6,0,0,252,252,0",
+            "name": "Regieleki",
+            "types": [
+              "ELECTRIC"
+            ],
+            "ability": "Transistor"
+          },
+          {
+            "id": "NAIPHORIA",
+            "species_id": "NAIPHORIA",
+            "level": 50,
+            "moves": [
+              {
+                "id": "CALMMIND",
+                "name": "Calm Mind"
+              },
+              {
+                "id": "MOONBLAST",
+                "name": "Moonblast"
+              },
+              {
+                "id": "FLOWINGDANCE",
+                "name": "Flowing Dance"
+              },
+              {
+                "id": "LIFEDEW",
+                "name": "Life Dew"
+              }
+            ],
+            "gender": "Female",
+            "ability_index": 2,
+            "item": "Leftovers",
+            "nature": "BOLD",
+            "ev": "252,0,252,0,0,6",
+            "name": "Naiphoria",
+            "types": [
+              "WATER",
+              "FAIRY"
+            ],
+            "ability": "Natural Cure"
+          },
+          {
+            "id": "DELPHOX",
+            "species_id": "DELPHOX",
+            "level": 50,
+            "moves": [
+              {
+                "id": "NASTYPLOT",
+                "name": "Nasty Plot"
+              },
+              {
+                "id": "FLAMETHROWER",
+                "name": "Flamethrower"
+              },
+              {
+                "id": "PSYSHOCK",
+                "name": "Psyshock"
+              },
+              {
+                "id": "DAZZLINGGLEAM",
+                "name": "Dazzling Gleam"
+              }
+            ],
+            "gender": "Female",
+            "ability_index": 0,
+            "item": "Delphoxite",
+            "nature": "TIMID",
+            "ev": "6,0,0,252,252,0",
+            "name": "Delphox",
+            "types": [
+              "FIRE",
+              "PSYCHIC"
+            ],
+            "ability": "Blaze"
+          }
+        ]
+      },
+      {
+        "version": "Doubles Easy",
+        "battle_type": "DoubleBattle",
+        "items": [
+          "Mega Ring"
+        ],
+        "pokemon": [
+          {
+            "id": "NAIPHORIA",
+            "species_id": "NAIPHORIA",
+            "level": 50,
+            "moves": [
+              {
+                "id": "FOLLOWME",
+                "name": "Follow Me"
+              },
+              {
+                "id": "DAZZLINGGLEAM",
+                "name": "Dazzling Gleam"
+              },
+              {
+                "id": "LIFEDEW",
+                "name": "Life Dew"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Female",
+            "ability_index": 1,
+            "item": "Sitrus Berry",
+            "nature": "BOLD",
+            "ev": "126,0,126,0,0,3",
+            "name": "Naiphoria",
+            "types": [
+              "WATER",
+              "FAIRY"
+            ],
+            "ability": "Cute Charm"
+          },
+          {
+            "id": "SCIZOR",
+            "species_id": "SCIZOR",
+            "level": 50,
+            "moves": [
+              {
+                "id": "BULLETPUNCH",
+                "name": "Bullet Punch"
+              },
+              {
+                "id": "XSCISSOR",
+                "name": "X-Scissor"
+              },
+              {
+                "id": "AERIALACE",
+                "name": "Aerial Ace"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 1,
+            "item": "Metal Coat",
+            "nature": "ADAMANT",
+            "ev": "126,126,0,0,0,3",
+            "name": "Scizor",
+            "types": [
+              "BUG",
+              "STEEL"
+            ],
+            "ability": "Technician"
+          },
+          {
+            "id": "REGIELEKI",
+            "species_id": "REGIELEKI",
+            "level": 50,
+            "moves": [
+              {
+                "id": "THUNDERCAGE",
+                "name": "Thunder Cage"
+              },
+              {
+                "id": "ELECTROWEB",
+                "name": "Electroweb"
+              },
+              {
+                "id": "VOLTSWITCH",
+                "name": "Volt Switch"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "ability_index": 0,
+            "item": "Magnet",
+            "nature": "TIMID",
+            "ev": "3,0,0,126,126,0",
+            "name": "Regieleki",
+            "types": [
+              "ELECTRIC"
+            ],
+            "ability": "Transistor"
+          },
+          {
+            "id": "DELPHOX",
+            "species_id": "DELPHOX",
+            "level": 50,
+            "moves": [
+              {
+                "id": "MYSTICALFIRE",
+                "name": "Mystical Fire"
+              },
+              {
+                "id": "PSYCHIC",
+                "name": "Psychic"
+              },
+              {
+                "id": "DAZZLINGGLEAM",
+                "name": "Dazzling Gleam"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Female",
+            "ability_index": 0,
+            "item": "Delphoxite",
+            "nature": "TIMID",
+            "ev": "3,0,0,126,126,0",
+            "name": "Delphox",
+            "types": [
+              "FIRE",
+              "PSYCHIC"
+            ],
+            "ability": "Blaze"
+          }
+        ]
+      },
+      {
+        "version": "Doubles Hard",
+        "battle_type": "DoubleBattle",
+        "items": [
+          "Mega Ring"
+        ],
+        "pokemon": [
+          {
+            "id": "NAIPHORIA",
+            "species_id": "NAIPHORIA",
+            "level": 50,
+            "moves": [
+              {
+                "id": "FOLLOWME",
+                "name": "Follow Me"
+              },
+              {
+                "id": "MOONBLAST",
+                "name": "Moonblast"
+              },
+              {
+                "id": "LIFEDEW",
+                "name": "Life Dew"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Female",
+            "ability_index": 1,
+            "item": "Sitrus Berry",
+            "nature": "BOLD",
+            "ev": "252,0,252,0,0,6",
+            "name": "Naiphoria",
+            "types": [
+              "WATER",
+              "FAIRY"
+            ],
+            "ability": "Cute Charm"
+          },
+          {
+            "id": "SCIZOR",
+            "species_id": "SCIZOR",
+            "level": 50,
+            "moves": [
+              {
+                "id": "SWORDSDANCE",
+                "name": "Swords Dance"
+              },
+              {
+                "id": "BULLETPUNCH",
+                "name": "Bullet Punch"
+              },
+              {
+                "id": "BUGBITE",
+                "name": "Bug Bite"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Male",
+            "ability_index": 1,
+            "item": "Life Orb",
+            "nature": "ADAMANT",
+            "ev": "252,252,0,0,0,6",
+            "name": "Scizor",
+            "types": [
+              "BUG",
+              "STEEL"
+            ],
+            "ability": "Technician"
+          },
+          {
+            "id": "REGIELEKI",
+            "species_id": "REGIELEKI",
+            "level": 50,
+            "moves": [
+              {
+                "id": "THUNDERBOLT",
+                "name": "Thunderbolt"
+              },
+              {
+                "id": "ELECTROWEB",
+                "name": "Electroweb"
+              },
+              {
+                "id": "VOLTSWITCH",
+                "name": "Volt Switch"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "ability_index": 0,
+            "item": "Magnet",
+            "nature": "TIMID",
+            "ev": "6,0,0,252,252,0",
+            "name": "Regieleki",
+            "types": [
+              "ELECTRIC"
+            ],
+            "ability": "Transistor"
+          },
+          {
+            "id": "DELPHOX",
+            "species_id": "DELPHOX",
+            "level": 50,
+            "moves": [
+              {
+                "id": "HEATWAVE",
+                "name": "Heat Wave"
+              },
+              {
+                "id": "PSYCHIC",
+                "name": "Psychic"
+              },
+              {
+                "id": "DAZZLINGGLEAM",
+                "name": "Dazzling Gleam"
+              },
+              {
+                "id": "PROTECT",
+                "name": "Protect"
+              }
+            ],
+            "gender": "Female",
+            "ability_index": 0,
+            "item": "Delphoxite",
+            "nature": "TIMID",
+            "ev": "6,0,0,252,252,0",
+            "name": "Delphox",
+            "types": [
+              "FIRE",
+              "PSYCHIC"
+            ],
+            "ability": "Blaze"
+          }
+        ]
+      }
+    ],
+    "facility": "Battle Theatre"
   }
 ]

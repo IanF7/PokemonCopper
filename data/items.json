@@ -99,8 +99,7 @@
     ],
     "namePlural": "Adamant Crystals",
     "pocket": "1",
-    "price": "20000",
-    "flags": "Fling_60"
+    "price": "20000"
   },
   {
     "name": "Adamant Mint",
@@ -255,7 +254,7 @@
   {
     "name": "Ancient Bell",
     "id": "ANCIENTBELL",
-    "description": "An old copper bell that has carvings of an desert oasis on it.",
+    "description": "An old copper bell that has carvings of a desert oasis on it.",
     "locations": [
       "Verde (Omno Town, Pokedex Reward 200)"
     ],
@@ -335,7 +334,7 @@
     "id": "AUROCITE",
     "description": "One of a variety of mysterious Mega Stones. Have Aurocyx hold it, and it will be able to Mega Evolve.",
     "locations": [
-      "Verde (Omno Town or Verde (Omno Town, Pokedex Reward 150 or 250))"
+      "Verde (Omno Town, with the Mega Ring if you chose Sparcyx, Pokedex Reward 150 if you chose Platyke, Pokedex Reward 250 if you chose Lagavo)"
     ],
     "namePlural": "Aurocites",
     "pocket": "1",
@@ -406,7 +405,7 @@
     "namePlural": "Bad Eggs",
     "pocket": "1",
     "price": "5000",
-    "flags": "Fling_30"
+    "flags": "Fling_80"
   },
   {
     "name": "Balm Mushroom",
@@ -557,7 +556,7 @@
     "namePlural": "Big Nuggets",
     "pocket": "1",
     "price": "40000",
-    "flags": "Fling_30"
+    "flags": "Fling_130"
   },
   {
     "name": "Big Pearl",
@@ -738,7 +737,7 @@
     "portionName": "capsule of Booster Energy",
     "portionNamePlural": "capsules of Booster Energy",
     "pocket": "1",
-    "price": "0",
+    "price": "3000",
     "flags": "Fling_30"
   },
   {
@@ -771,6 +770,19 @@
     "pocket": "1",
     "price": "3000",
     "flags": "Fling_10"
+  },
+  {
+    "name": "Bug Lure",
+    "id": "BUGLURE",
+    "description": "An item that increases the odds of wild Bug-type Pokémon that can be found at the given location appearing for 250 steps after its use.",
+    "locations": [
+      "Tulpo House 3"
+    ],
+    "namePlural": "Bug Lures",
+    "pocket": "1",
+    "price": "1000",
+    "fieldUse": "Direct",
+    "flags": "Lure,Fling_30"
   },
   {
     "name": "Bug Memory",
@@ -1253,7 +1265,7 @@
     ],
     "namePlural": "Cornerstone Masks",
     "pocket": "1",
-    "price": "0",
+    "price": "10000",
     "flags": "Fling_60"
   },
   {
@@ -1354,6 +1366,19 @@
     "pocket": "1",
     "price": "4000",
     "flags": "Fling_60"
+  },
+  {
+    "name": "Dark Lure",
+    "id": "DARKLURE",
+    "description": "An item that increases the odds of wild Dark-type Pokémon that can be found at the given location appearing for 250 steps after its use.",
+    "locations": [
+      "Tulpo House 3"
+    ],
+    "namePlural": "Dark Lures",
+    "pocket": "1",
+    "price": "1000",
+    "fieldUse": "Direct",
+    "flags": "Lure,Fling_30"
   },
   {
     "name": "Dark Memory",
@@ -1487,7 +1512,7 @@
     ],
     "namePlural": "DNA Splicers",
     "pocket": "8",
-    "price": "0",
+    "price": "10000",
     "fieldUse": "OnPokemon",
     "flags": "KeyItem"
   },
@@ -1539,6 +1564,19 @@
     "pocket": "1",
     "price": "3000",
     "flags": "Fling_70"
+  },
+  {
+    "name": "Dragon Lure",
+    "id": "DRAGONLURE",
+    "description": "An item that increases the odds of wild Dragon-type Pokémon that can be found at the given location appearing for 250 steps after its use.",
+    "locations": [
+      "Tulpo House 3"
+    ],
+    "namePlural": "Dragon Lures",
+    "pocket": "1",
+    "price": "1000",
+    "fieldUse": "Direct",
+    "flags": "Lure,Fling_30"
   },
   {
     "name": "Dragon Memory",
@@ -1616,7 +1654,7 @@
   {
     "name": "Druddigon Summon",
     "id": "ROCKCLIMBITEM",
-    "description": "This can be used to summon an Druddigon that can carry you up sharp cliffs.",
+    "description": "This can be used to summon a Druddigon that can carry you up sharp cliffs.",
     "locations": [
       "Tarsun City"
     ],
@@ -1738,6 +1776,19 @@
     "flags": "Fling_80"
   },
   {
+    "name": "Electric Lure",
+    "id": "ELECTRICLURE",
+    "description": "An item that increases the odds of wild Electric-type Pokémon that can be found at the given location appearing for 250 steps after its use.",
+    "locations": [
+      "Tulpo House 3"
+    ],
+    "namePlural": "Electric Lures",
+    "pocket": "1",
+    "price": "1000",
+    "fieldUse": "Direct",
+    "flags": "Lure,Fling_30"
+  },
+  {
     "name": "Electric Memory",
     "id": "ELECTRICMEMORY",
     "description": "A memory disc containing Electric-type data. It changes the holder's type if held by a certain Pokémon.",
@@ -1853,6 +1904,7 @@
       "Statera Canyon 2",
       "Kamemeka Town",
       "Pokemon League Mart",
+      "Horizon Cup Stadium Prep Room Mart",
       "Rasm Game Corner (Prize Vendor)"
     ],
     "namePlural": "Ethers",
@@ -2030,7 +2082,20 @@
     "namePlural": "Fairy Feathers",
     "pocket": "1",
     "price": "3000",
-    "flags": "Fling_20"
+    "flags": "Fling_10"
+  },
+  {
+    "name": "Fairy Lure",
+    "id": "FAIRYLURE",
+    "description": "An item that increases the odds of wild Fairy-type Pokémon that can be found at the given location appearing for 250 steps after its use.",
+    "locations": [
+      "Tulpo House 3"
+    ],
+    "namePlural": "Fairy Lures",
+    "pocket": "1",
+    "price": "1000",
+    "fieldUse": "Direct",
+    "flags": "Lure,Fling_30"
   },
   {
     "name": "Fairy Memory",
@@ -2082,6 +2147,19 @@
     "flags": "MegaStone,Fling_80"
   },
   {
+    "name": "Fighting Lure",
+    "id": "FIGHTINGLURE",
+    "description": "An item that increases the odds of wild Fighting-type Pokémon that can be found at the given location appearing for 250 steps after its use.",
+    "locations": [
+      "Tulpo House 3"
+    ],
+    "namePlural": "Fighting Lures",
+    "pocket": "1",
+    "price": "1000",
+    "fieldUse": "Direct",
+    "flags": "Lure,Fling_30"
+  },
+  {
     "name": "Fighting Memory",
     "id": "FIGHTINGMEMORY",
     "description": "A memory disc containing Fighting-type data. It changes the holder's type if held by a certain Pokémon.",
@@ -2104,6 +2182,19 @@
     "pocket": "5",
     "price": "20",
     "flags": "Berry,Fling_10,NaturalGift_BUG_80"
+  },
+  {
+    "name": "Fire Lure",
+    "id": "FIRELURE",
+    "description": "An item that increases the odds of wild Fire-type Pokémon that can be found at the given location appearing for 250 steps after its use.",
+    "locations": [
+      "Tulpo House 3"
+    ],
+    "namePlural": "Fire Lures",
+    "pocket": "1",
+    "price": "1000",
+    "fieldUse": "Direct",
+    "flags": "Lure,Fling_30"
   },
   {
     "name": "Fire Memory",
@@ -2203,7 +2294,7 @@
     "namePlural": "Flower Sweets",
     "pocket": "1",
     "price": "500",
-    "flags": "Fling_10"
+    "flags": "Fling_0"
   },
   {
     "name": "Fluffy Tail",
@@ -2229,6 +2320,19 @@
     "pocket": "1",
     "price": "0",
     "flags": "MegaStone,Fling_80"
+  },
+  {
+    "name": "Flying Lure",
+    "id": "FLYINGLURE",
+    "description": "An item that increases the odds of wild Flying-type Pokémon that can be found at the given location appearing for 250 steps after its use.",
+    "locations": [
+      "Tulpo House 3"
+    ],
+    "namePlural": "Flying Lures",
+    "pocket": "1",
+    "price": "1000",
+    "fieldUse": "Direct",
+    "flags": "Lure,Fling_30"
   },
   {
     "name": "Flying Memory",
@@ -2274,10 +2378,11 @@
     "description": "Water with high mineral content. It can be used to restore 30 HP to a single Pokémon.",
     "locations": [
       "Omno Town",
-      "Jepitur Dept. Store Roof",
+      "Jepitur Dept. Store Rooftop",
       "Statera Canyon 2",
       "Player House (Terah Town)",
       "Cerrumy Park Ranger",
+      "Nuves Park Ranger",
       "Cerrumy House 1",
       "Jepitur House 4"
     ],
@@ -2485,6 +2590,19 @@
     "flags": "Fling_10"
   },
   {
+    "name": "Ghost Lure",
+    "id": "GHOSTLURE",
+    "description": "An item that increases the odds of wild Ghost-type Pokémon that can be found at the given location appearing for 250 steps after its use.",
+    "locations": [
+      "Tulpo House 3"
+    ],
+    "namePlural": "Ghost Lures",
+    "pocket": "1",
+    "price": "1000",
+    "fieldUse": "Direct",
+    "flags": "Lure,Fling_30"
+  },
+  {
     "name": "Ghost Memory",
     "id": "GHOSTMEMORY",
     "description": "A memory disc containing Ghost-type data. It changes the holder's type if held by a certain Pokémon.",
@@ -2505,7 +2623,7 @@
     ],
     "namePlural": "Gimmighoul Coins",
     "pocket": "1",
-    "price": "0",
+    "price": "999",
     "flags": "Fling_10"
   },
   {
@@ -2578,9 +2696,22 @@
     ],
     "namePlural": "Gracideas",
     "pocket": "8",
-    "price": "0",
+    "price": "10000",
     "fieldUse": "OnPokemon",
     "flags": "KeyItem"
+  },
+  {
+    "name": "Grass Lure",
+    "id": "GRASSLURE",
+    "description": "An item that increases the odds of wild Grass-type Pokémon that can be found at the given location appearing for 250 steps after its use.",
+    "locations": [
+      "Tulpo House 3"
+    ],
+    "namePlural": "Grass Lures",
+    "pocket": "1",
+    "price": "1000",
+    "fieldUse": "Direct",
+    "flags": "Lure,Fling_30"
   },
   {
     "name": "Grass Memory",
@@ -2669,8 +2800,7 @@
     ],
     "namePlural": "Griseous Cores",
     "pocket": "1",
-    "price": "20000",
-    "flags": "Fling_60"
+    "price": "20000"
   },
   {
     "name": "Griseous Orb",
@@ -2683,6 +2813,19 @@
     "pocket": "1",
     "price": "10000",
     "flags": "Fling_60"
+  },
+  {
+    "name": "Ground Lure",
+    "id": "GROUNDLURE",
+    "description": "An item that increases the odds of wild Ground-type Pokémon that can be found at the given location appearing for 250 steps after its use.",
+    "locations": [
+      "Tulpo House 3"
+    ],
+    "namePlural": "Ground Lures",
+    "pocket": "1",
+    "price": "1000",
+    "fieldUse": "Direct",
+    "flags": "Lure,Fling_30"
   },
   {
     "name": "Ground Memory",
@@ -2750,7 +2893,7 @@
     "id": "HARDSTONE",
     "description": "An item to be held by a Pokémon. It is an unbreakable stone that ups the power of Rock-type moves.",
     "locations": [
-      "Seri Mine",
+      "Seri Town Mine",
       "Azori Terrarium"
     ],
     "namePlural": "Hard Stones",
@@ -2836,7 +2979,7 @@
     ],
     "namePlural": "Hearthflame Masks",
     "pocket": "1",
-    "price": "0",
+    "price": "10000",
     "flags": "Fling_60"
   },
   {
@@ -2993,7 +3136,7 @@
       "Pokemarts",
       "Route 12",
       "Route 13",
-      "Lake Trtiron",
+      "Lake Triton",
       "Callisto Cave",
       "Route 19",
       "Route 17",
@@ -3032,6 +3175,19 @@
     "price": "200",
     "fieldUse": "OnPokemon",
     "flags": "Fling_30"
+  },
+  {
+    "name": "Ice Lure",
+    "id": "ICELURE",
+    "description": "An item that increases the odds of wild Ice-type Pokémon that can be found at the given location appearing for 250 steps after its use.",
+    "locations": [
+      "Tulpo House 3"
+    ],
+    "namePlural": "Ice Lures",
+    "pocket": "1",
+    "price": "1000",
+    "fieldUse": "Direct",
+    "flags": "Lure,Fling_30"
   },
   {
     "name": "Ice Memory",
@@ -3109,7 +3265,7 @@
     ],
     "namePlural": "Indigo Disks",
     "pocket": "8",
-    "price": "0",
+    "price": "10000",
     "flags": "KeyItem"
   },
   {
@@ -3191,13 +3347,13 @@
     "flags": "Berry,Fling_10,NaturalGift_DRAGON_100"
   },
   {
-    "name": "Jinglongite",
+    "name": "Jinlongite",
     "id": "JINLONGITE",
-    "description": "One of a variety of mysterious Mega Stones. Have Jinglong hold it, and it will be able to Mega Evolve.",
+    "description": "One of a variety of mysterious Mega Stones. Have Jinlong hold it, and it will be able to Mega Evolve.",
     "locations": [
       "Statera Canyon 1"
     ],
-    "namePlural": "Jinglongites",
+    "namePlural": "Jinlongites",
     "pocket": "1",
     "price": "0",
     "flags": "MegaStone,Fling_80"
@@ -3343,6 +3499,84 @@
     "flags": "KeyItem"
   },
   {
+    "name": "Large Courage Candy",
+    "id": "LARGECOURAGECANDY",
+    "description": "A nutritious snack for Pokémon. It raises a single Pokémon's Sp. Def IV to its max.",
+    "locations": [
+      "Battle Frontier"
+    ],
+    "namePlural": "Large Courage Candies",
+    "pocket": "2",
+    "price": "20000",
+    "fieldUse": "OnPokemon",
+    "flags": "Fling_30"
+  },
+  {
+    "name": "Large Health Candy",
+    "id": "LARGEHEALTHCANDY",
+    "description": "A nutritious snack for Pokémon. It raises a single Pokémon's HP IV to its max.",
+    "locations": [
+      "Battle Frontier"
+    ],
+    "namePlural": "Large Health Candies",
+    "pocket": "2",
+    "price": "20000",
+    "fieldUse": "OnPokemon",
+    "flags": "Fling_30"
+  },
+  {
+    "name": "Large Mighty Candy",
+    "id": "LARGEMIGHTYCANDY",
+    "description": "A nutritious snack for Pokémon. It raises a single Pokémon's Attack IV to its max.",
+    "locations": [
+      "Battle Frontier"
+    ],
+    "namePlural": "Large Mighty Candies",
+    "pocket": "2",
+    "price": "20000",
+    "fieldUse": "OnPokemon",
+    "flags": "Fling_30"
+  },
+  {
+    "name": "Large Quick Candy",
+    "id": "LARGEQUICKCANDY",
+    "description": "A nutritious snack for Pokémon. It raises a single Pokémon's Speed IV to its max.",
+    "locations": [
+      "Battle Frontier"
+    ],
+    "namePlural": "Large Quick Candies",
+    "pocket": "2",
+    "price": "20000",
+    "fieldUse": "OnPokemon",
+    "flags": "Fling_30"
+  },
+  {
+    "name": "Large Smart Candy",
+    "id": "LARGESMARTCANDY",
+    "description": "A nutritious snack for Pokémon. It raises a single Pokémon's Sp. Atk IV to its max.",
+    "locations": [
+      "Battle Frontier"
+    ],
+    "namePlural": "Large Smart Candies",
+    "pocket": "2",
+    "price": "20000",
+    "fieldUse": "OnPokemon",
+    "flags": "Fling_30"
+  },
+  {
+    "name": "Large Tough Candy",
+    "id": "LARGETOUGHCANDY",
+    "description": "A nutritious snack for Pokémon. It raises a single Pokémon's Defense IV to its max.",
+    "locations": [
+      "Battle Frontier"
+    ],
+    "namePlural": "Large Tough Candies",
+    "pocket": "2",
+    "price": "20000",
+    "fieldUse": "OnPokemon",
+    "flags": "Fling_30"
+  },
+  {
     "name": "Latiasite",
     "id": "LATIASITE",
     "description": "One of a variety of mysterious Mega Stones. Have Latias hold it, and it will be able to Mega Evolve.",
@@ -3371,7 +3605,7 @@
     "id": "LATREMORITE",
     "description": "One of a variety of mysterious Mega Stones. Have Latremor hold it, and it will be able to Mega Evolve.",
     "locations": [
-      "Verde (Omno Town or Verde (Omno Town, Pokedex Reward))"
+      "Verde (Omno Town, with the Mega Ring if you chose Lagavo, Pokedex Reward 150 if you chose Sparcyx, Pokedex Reward 250 if you chose Platyke)"
     ],
     "namePlural": "Latremorites",
     "pocket": "1",
@@ -3592,7 +3826,7 @@
   {
     "name": "Linking Cord",
     "id": "LINKINGCORD",
-    "description": "A string exuding energy that makes you feel a strange sense of connection. It’s loved by certain Pokémon.",
+    "description": "A string exuding energy that makes you feel a strange sense of connection. It's loved by certain Pokémon.",
     "locations": [
       "Jepitur Dept. Store Floor 4",
       "Azori Terrarium",
@@ -3602,7 +3836,7 @@
     "pocket": "1",
     "price": "5000",
     "fieldUse": "OnPokemon",
-    "flags": "EvolutionStone,Fling_20"
+    "flags": "EvolutionStone,Fling_30"
   },
   {
     "name": "Loaded Dice",
@@ -3734,7 +3968,7 @@
     "namePlural": "Lucky Horns",
     "pocket": "1",
     "price": "4000",
-    "flags": "Fling_30"
+    "flags": "Fling_40"
   },
   {
     "name": "Lucky Punch",
@@ -3777,6 +4011,19 @@
     "flags": "Fling_30"
   },
   {
+    "name": "Lure",
+    "id": "LURE",
+    "description": "An item that increases the odds of wild Pokémon appearing for 200 steps after its use.",
+    "locations": [
+      "Tulpo House 3"
+    ],
+    "namePlural": "Lures",
+    "pocket": "1",
+    "price": "800",
+    "fieldUse": "Direct",
+    "flags": "Lure,Fling_30"
+  },
+  {
     "name": "Lure Ball",
     "id": "LUREBALL",
     "description": "A Poké Ball for catching Pokémon hooked by a Rod when fishing.",
@@ -3798,8 +4045,7 @@
     ],
     "namePlural": "Lustrous Globes",
     "pocket": "1",
-    "price": "20000",
-    "flags": "Fling_60"
+    "price": "20000"
   },
   {
     "name": "Lustrous Orb",
@@ -4103,6 +4349,84 @@
     "flags": "MegaStone,Fling_80"
   },
   {
+    "name": "Medium Courage Candy",
+    "id": "MEDIUMCOURAGECANDY",
+    "description": "A nutritious snack for Pokémon. It raises a single Pokémon's Sp. Def IV by 5.",
+    "locations": [
+      "Battle Frontier"
+    ],
+    "namePlural": "Medium Courage Candies",
+    "pocket": "2",
+    "price": "17000",
+    "fieldUse": "OnPokemon",
+    "flags": "Fling_30"
+  },
+  {
+    "name": "Medium Health Candy",
+    "id": "MEDIUMHEALTHCANDY",
+    "description": "A nutritious snack for Pokémon. It raises a single Pokémon's HP IV by 5.",
+    "locations": [
+      "Battle Frontier"
+    ],
+    "namePlural": "Medium Health Candies",
+    "pocket": "2",
+    "price": "17000",
+    "fieldUse": "OnPokemon",
+    "flags": "Fling_30"
+  },
+  {
+    "name": "Medium Mighty Candy",
+    "id": "MEDIUMMIGHTYCANDY",
+    "description": "A nutritious snack for Pokémon. It raises a single Pokémon's Attack IV by 5.",
+    "locations": [
+      "Battle Frontier"
+    ],
+    "namePlural": "Medium Mighty Candies",
+    "pocket": "2",
+    "price": "17000",
+    "fieldUse": "OnPokemon",
+    "flags": "Fling_30"
+  },
+  {
+    "name": "Medium Quick Candy",
+    "id": "MEDIUMQUICKCANDY",
+    "description": "A nutritious snack for Pokémon. It raises a single Pokémon's Speed IV by 5.",
+    "locations": [
+      "Battle Frontier"
+    ],
+    "namePlural": "Medium Quick Candies",
+    "pocket": "2",
+    "price": "17000",
+    "fieldUse": "OnPokemon",
+    "flags": "Fling_30"
+  },
+  {
+    "name": "Medium Smart Candy",
+    "id": "MEDIUMSMARTCANDY",
+    "description": "A nutritious snack for Pokémon. It raises a single Pokémon's Sp. Atk IV by 5.",
+    "locations": [
+      "Battle Frontier"
+    ],
+    "namePlural": "Medium Smart Candies",
+    "pocket": "2",
+    "price": "17000",
+    "fieldUse": "OnPokemon",
+    "flags": "Fling_30"
+  },
+  {
+    "name": "Medium Tough Candy",
+    "id": "MEDIUMTOUGHCANDY",
+    "description": "A nutritious snack for Pokémon. It raises a single Pokémon's Defense IV by 5.",
+    "locations": [
+      "Battle Frontier"
+    ],
+    "namePlural": "Medium Tough Candies",
+    "pocket": "2",
+    "price": "17000",
+    "fieldUse": "OnPokemon",
+    "flags": "Fling_30"
+  },
+  {
     "name": "Mega Ring",
     "id": "MEGARING",
     "description": "This ring contains an untold power that somehow enables Pokémon carrying Mega Stones to Mega Evolve.",
@@ -4176,7 +4500,7 @@
     "pocket": "1",
     "price": "3000",
     "fieldUse": "OnPokemon",
-    "flags": "EvolutionStone,Fling_30"
+    "flags": "EvolutionStone"
   },
   {
     "name": "Metal Coat",
@@ -4216,7 +4540,7 @@
     ],
     "namePlural": "Meteorites",
     "pocket": "8",
-    "price": "0",
+    "price": "10000",
     "fieldUse": "OnPokemon",
     "flags": "KeyItem"
   },
@@ -4444,7 +4768,7 @@
     ],
     "namePlural": "Mythical Pecha Berries",
     "pocket": "8",
-    "price": "0",
+    "price": "10000",
     "flags": "KeyItem"
   },
   {
@@ -4456,7 +4780,7 @@
     ],
     "namePlural": "N-Lunarizers",
     "pocket": "8",
-    "price": "0",
+    "price": "10000",
     "fieldUse": "OnPokemon",
     "flags": "KeyItem"
   },
@@ -4469,7 +4793,7 @@
     ],
     "namePlural": "N-Solarizers",
     "pocket": "8",
-    "price": "0",
+    "price": "10000",
     "fieldUse": "OnPokemon",
     "flags": "KeyItem"
   },
@@ -4548,6 +4872,19 @@
     "flags": "Fling_30"
   },
   {
+    "name": "Normal Lure",
+    "id": "NORMALLURE",
+    "description": "An item that increases the odds of wild Normal-type Pokémon that can be found at the given location appearing for 250 steps after its use.",
+    "locations": [
+      "Tulpo House 3"
+    ],
+    "namePlural": "Normal Lures",
+    "pocket": "1",
+    "price": "1000",
+    "fieldUse": "Direct",
+    "flags": "Lure,Fling_30"
+  },
+  {
     "name": "Nugget",
     "id": "NUGGET",
     "description": "A nugget of pure gold that gives off a lustrous gleam. It can be sold at a high price to shops.",
@@ -4595,9 +4932,9 @@
       "Tethys Dig Site"
     ],
     "namePlural": "Odd Keystones",
-    "pocket": "1",
+    "pocket": "8",
     "price": "2100",
-    "flags": "Fling_80"
+    "flags": "KeyItem"
   },
   {
     "name": "Old Rod",
@@ -4631,7 +4968,7 @@
     "id": "OVALCHARM",
     "description": "An oval charm said to increase the chance of Eggs being found at the Day Care.",
     "locations": [
-      "Verde (Omno Town, Pokedex Reward 450)"
+      "Verde (Omno Town, Pokedex Reward 400)"
     ],
     "namePlural": "Oval Charms",
     "pocket": "8",
@@ -4706,7 +5043,7 @@
     "id": "PEARLSTRING",
     "description": "Very large pearls that sparkle in a pretty silver color. A maniac will buy them for a high price.",
     "locations": [
-      "Tethys Desert"
+      "Tethys Dig Site"
     ],
     "namePlural": "Pearl Strings",
     "pocket": "1",
@@ -4831,7 +5168,7 @@
     "id": "PLATYPUNCHITE",
     "description": "One of a variety of mysterious Mega Stones. Have Platypunch hold it, and it will be able to Mega Evolve.",
     "locations": [
-      "Verde (Omno Town or Verde (Omno Town, Pokedex Reward 150 or 250))"
+      "Verde (Omno Town, with the Mega Ring if you chose Platyke, Pokedex Reward 150 if you chose Lagavo, Pokedex Reward 250 if you chose Sparcyx)"
     ],
     "namePlural": "Platypunchites",
     "pocket": "1",
@@ -4850,6 +5187,19 @@
     "pocket": "1",
     "price": "3000",
     "flags": "Fling_70"
+  },
+  {
+    "name": "Poison Lure",
+    "id": "POISONLURE",
+    "description": "An item that increases the odds of wild Poison-type Pokémon that can be found at the given location appearing for 250 steps after its use.",
+    "locations": [
+      "Tulpo House 3"
+    ],
+    "namePlural": "Poison Lures",
+    "pocket": "1",
+    "price": "1000",
+    "fieldUse": "Direct",
+    "flags": "Lure,Fling_30"
   },
   {
     "name": "Poison Memory",
@@ -5122,6 +5472,8 @@
     "id": "PROTECTOR",
     "description": "A protective item of some sort. It is extremely stiff and heavy. It is loved by a certain Pokémon.",
     "locations": [
+      "Route 18",
+      "Jepitur Dept. Store Floor 4",
       "Azori Terrarium"
     ],
     "namePlural": "Protectors",
@@ -5145,6 +5497,19 @@
     "price": "10000",
     "fieldUse": "OnPokemon",
     "flags": "Fling_30"
+  },
+  {
+    "name": "Psychic Lure",
+    "id": "PSYCHICLURE",
+    "description": "An item that increases the odds of wild Psychic-type Pokémon that can be found at the given location appearing for 250 steps after its use.",
+    "locations": [
+      "Tulpo House 3"
+    ],
+    "namePlural": "Psychic Lures",
+    "pocket": "1",
+    "price": "1000",
+    "fieldUse": "Direct",
+    "flags": "Lure,Fling_30"
   },
   {
     "name": "Psychic Memory",
@@ -5352,7 +5717,7 @@
     "id": "RARECANDY",
     "description": "A candy that is packed with energy. It raises the level of a single Pokémon by one.",
     "locations": [
-      "Jepitur Dept Store Floor 2",
+      "Jepitur Dept. Store Floor 2",
       "Pokemarts (Post Game)",
       "Rasm Game Corner (Prize Vendor)"
     ],
@@ -5483,7 +5848,7 @@
     "portionName": "set of Reins of Unity",
     "portionNamePlural": "sets of Reins of Unity",
     "pocket": "8",
-    "price": "0",
+    "price": "10000",
     "fieldUse": "OnPokemon",
     "flags": "KeyItem"
   },
@@ -5583,7 +5948,8 @@
       "Route 13",
       "Route 7",
       "Tethys Desert",
-      "Route 17"
+      "Route 17",
+      "Route 4"
     ],
     "namePlural": "Revives",
     "pocket": "2",
@@ -5652,6 +6018,19 @@
     "pocket": "1",
     "price": "2000",
     "flags": "Fling_10"
+  },
+  {
+    "name": "Rock Lure",
+    "id": "ROCKLURE",
+    "description": "An item that increases the odds of wild Rock-type Pokémon that can be found at the given location appearing for 250 steps after its use.",
+    "locations": [
+      "Tulpo House 3"
+    ],
+    "namePlural": "Rock Lures",
+    "pocket": "1",
+    "price": "1000",
+    "fieldUse": "Direct",
+    "flags": "Lure,Fling_30"
   },
   {
     "name": "Rock Memory",
@@ -5940,7 +6319,7 @@
     ],
     "namePlural": "Scroll of Darkness",
     "pocket": "1",
-    "price": "0",
+    "price": "3000",
     "fieldUse": "OnPokemon",
     "flags": "EvolutionStone,Fling_30"
   },
@@ -5953,7 +6332,7 @@
     ],
     "namePlural": "Scroll of Waters",
     "pocket": "1",
-    "price": "0",
+    "price": "3000",
     "fieldUse": "OnPokemon",
     "flags": "EvolutionStone,Fling_30"
   },
@@ -6058,7 +6437,7 @@
     "id": "SHINYCHARM",
     "description": "A shiny charm said to increase the chance of finding a Shiny Pokémon.",
     "locations": [
-      "Verde (Omno Town, Pokedex Reward 500)"
+      "Verde (Omno Town, Pokedex Reward 501)"
     ],
     "namePlural": "Shiny Charms",
     "pocket": "8",
@@ -6194,6 +6573,84 @@
     "flags": "MegaStone,Fling_80"
   },
   {
+    "name": "Small Courage Candy",
+    "id": "SMALLCOURAGECANDY",
+    "description": "A nutritious snack for Pokémon. It raises a single Pokémon's Sp. Def IV by 1.",
+    "locations": [
+      "Battle Frontier"
+    ],
+    "namePlural": "Small Courage Candies",
+    "pocket": "2",
+    "price": "15000",
+    "fieldUse": "OnPokemon",
+    "flags": "Fling_30"
+  },
+  {
+    "name": "Small Health Candy",
+    "id": "SMALLHEALTHCANDY",
+    "description": "A nutritious snack for Pokémon. It raises a single Pokémon's HP IV by 1.",
+    "locations": [
+      "Battle Frontier"
+    ],
+    "namePlural": "Small Health Candies",
+    "pocket": "2",
+    "price": "15000",
+    "fieldUse": "OnPokemon",
+    "flags": "Fling_30"
+  },
+  {
+    "name": "Small Mighty Candy",
+    "id": "SMALLMIGHTYCANDY",
+    "description": "A nutritious snack for Pokémon. It raises a single Pokémon's Attack IV by 1.",
+    "locations": [
+      "Battle Frontier"
+    ],
+    "namePlural": "Small Mighty Candies",
+    "pocket": "2",
+    "price": "15000",
+    "fieldUse": "OnPokemon",
+    "flags": "Fling_30"
+  },
+  {
+    "name": "Small Quick Candy",
+    "id": "SMALLQUICKCANDY",
+    "description": "A nutritious snack for Pokémon. It raises a single Pokémon's Speed IV by 1.",
+    "locations": [
+      "Battle Frontier"
+    ],
+    "namePlural": "Small Quick Candies",
+    "pocket": "2",
+    "price": "15000",
+    "fieldUse": "OnPokemon",
+    "flags": "Fling_30"
+  },
+  {
+    "name": "Small Smart Candy",
+    "id": "SMALLSMARTCANDY",
+    "description": "A nutritious snack for Pokémon. It raises a single Pokémon's Sp. Atk IV by 1.",
+    "locations": [
+      "Battle Frontier"
+    ],
+    "namePlural": "Small Smart Candies",
+    "pocket": "2",
+    "price": "15000",
+    "fieldUse": "OnPokemon",
+    "flags": "Fling_30"
+  },
+  {
+    "name": "Small Tough Candy",
+    "id": "SMALLTOUGHCANDY",
+    "description": "A nutritious snack for Pokémon. It raises a single Pokémon's Defense IV by 1.",
+    "locations": [
+      "Battle Frontier"
+    ],
+    "namePlural": "Small Tough Candies",
+    "pocket": "2",
+    "price": "15000",
+    "fieldUse": "OnPokemon",
+    "flags": "Fling_30"
+  },
+  {
     "name": "Smoke Ball",
     "id": "SMOKEBALL",
     "description": "An item to be held by a Pokémon. It enables the holder to flee from any wild Pokémon without fail.",
@@ -6254,7 +6711,8 @@
       "Penetun House 4",
       "Kamemeka House 3",
       "Tarsun House 1",
-      "Statera Canyon"
+      "Statera Canyon",
+      "Battle Frontier House 1"
     ],
     "namePlural": "Soda Pops",
     "portionName": "bottle of Soda Pop",
@@ -6302,6 +6760,84 @@
     "namePlural": "Soul Dews",
     "pocket": "1",
     "price": "5000",
+    "flags": "Fling_30"
+  },
+  {
+    "name": "Sour Courage Candy",
+    "id": "SOURCOURAGECANDY",
+    "description": "A nutritious snack for Pokémon. It lowers a single Pokémon's Sp. Def IV to 0.",
+    "locations": [
+      "Battle Frontier"
+    ],
+    "namePlural": "Sour Courage Candies",
+    "pocket": "2",
+    "price": "15000",
+    "fieldUse": "OnPokemon",
+    "flags": "Fling_30"
+  },
+  {
+    "name": "Sour Health Candy",
+    "id": "SOURHEALTHCANDY",
+    "description": "A nutritious snack for Pokémon. It lowers a single Pokémon's HP IV to 0.",
+    "locations": [
+      "Battle Frontier"
+    ],
+    "namePlural": "Sour Health Candies",
+    "pocket": "2",
+    "price": "15000",
+    "fieldUse": "OnPokemon",
+    "flags": "Fling_30"
+  },
+  {
+    "name": "Sour Mighty Candy",
+    "id": "SOURMIGHTYCANDY",
+    "description": "A nutritious snack for Pokémon. It lowers a single Pokémon's Attack IV to 0.",
+    "locations": [
+      "Battle Frontier"
+    ],
+    "namePlural": "Sour Mighty Candies",
+    "pocket": "2",
+    "price": "15000",
+    "fieldUse": "OnPokemon",
+    "flags": "Fling_30"
+  },
+  {
+    "name": "Sour Quick Candy",
+    "id": "SOURQUICKCANDY",
+    "description": "A nutritious snack for Pokémon. It lowers a single Pokémon's Speed IV to 0.",
+    "locations": [
+      "Battle Frontier"
+    ],
+    "namePlural": "Sour Quick Candies",
+    "pocket": "2",
+    "price": "15000",
+    "fieldUse": "OnPokemon",
+    "flags": "Fling_30"
+  },
+  {
+    "name": "Sour Smart Candy",
+    "id": "SOURSMARTCANDY",
+    "description": "A nutritious snack for Pokémon. It lowers a single Pokémon's Sp. Atk IV to 0.",
+    "locations": [
+      "Battle Frontier"
+    ],
+    "namePlural": "Sour Smart Candies",
+    "pocket": "2",
+    "price": "15000",
+    "fieldUse": "OnPokemon",
+    "flags": "Fling_30"
+  },
+  {
+    "name": "Sour Tough Candy",
+    "id": "SOURTOUGHCANDY",
+    "description": "A nutritious snack for Pokémon. It lowers a single Pokémon's Defense IV to 0.",
+    "locations": [
+      "Battle Frontier"
+    ],
+    "namePlural": "Sour Tough Candies",
+    "pocket": "2",
+    "price": "15000",
+    "fieldUse": "OnPokemon",
     "flags": "Fling_30"
   },
   {
@@ -6440,6 +6976,19 @@
     "pocket": "1",
     "price": "0",
     "flags": "MegaStone,Fling_80"
+  },
+  {
+    "name": "Steel Lure",
+    "id": "STEELLURE",
+    "description": "An item that increases the odds of wild Steel-type Pokémon that can be found at the given location appearing for 250 steps after its use.",
+    "locations": [
+      "Tulpo House 3"
+    ],
+    "namePlural": "Steel Lures",
+    "pocket": "1",
+    "price": "1000",
+    "fieldUse": "Direct",
+    "flags": "Lure,Fling_30"
   },
   {
     "name": "Steel Memory",
@@ -6681,7 +7230,7 @@
     ],
     "namePlural": "Teal Masks",
     "pocket": "8",
-    "price": "0",
+    "price": "10000",
     "flags": "KeyItem,Fling_60"
   },
   {
@@ -6969,6 +7518,19 @@
     "flags": "Berry,Fling_10,NaturalGift_ELECTRIC_80"
   },
   {
+    "name": "Water Lure",
+    "id": "WATERLURE",
+    "description": "An item that increases the odds of wild Water-type Pokémon that can be found at the given location appearing for 250 steps after its use.",
+    "locations": [
+      "Tulpo House 3"
+    ],
+    "namePlural": "Water Lures",
+    "pocket": "1",
+    "price": "1000",
+    "fieldUse": "Direct",
+    "flags": "Lure,Fling_30"
+  },
+  {
     "name": "Water Memory",
     "id": "WATERMEMORY",
     "description": "A memory disc containing Water-type data. It changes the holder's type if held by a certain Pokémon.",
@@ -7031,7 +7593,7 @@
     ],
     "namePlural": "Wellspring Masks",
     "pocket": "1",
-    "price": "0",
+    "price": "10000",
     "flags": "Fling_60"
   },
   {
@@ -7263,7 +7825,7 @@
     ],
     "namePlural": "Zygarde Cubes",
     "pocket": "8",
-    "price": "20000",
+    "price": "10000",
     "fieldUse": "OnPokemon",
     "flags": "KeyItem"
   },
