@@ -116126,20 +116126,20 @@
       }
     ],
     "base_stats": [
-      45,
       50,
       70,
-      55,
-      40,
-      70
+      70,
+      60,
+      20,
+      60
     ],
     "base_stats_dict": {
-      "HP": 45,
-      "ATK": 50,
+      "HP": 50,
+      "ATK": 70,
       "DEF": 70,
-      "SPA": 40,
-      "SPD": 70,
-      "SPE": 55
+      "SPA": 20,
+      "SPD": 60,
+      "SPE": 60
     },
     "base_stat_total": 330,
     "growth_rate": "Medium",
@@ -116860,18 +116860,18 @@
     ],
     "base_stats": [
       75,
-      75,
+      100,
       100,
       90,
-      55,
-      100
+      40,
+      90
     ],
     "base_stats_dict": {
       "HP": 75,
-      "ATK": 75,
+      "ATK": 100,
       "DEF": 100,
-      "SPA": 55,
-      "SPD": 100,
+      "SPA": 40,
+      "SPD": 90,
       "SPE": 90
     },
     "base_stat_total": 495,
@@ -346364,9 +346364,9 @@
     ],
     "abilities": [
       {
-        "id": "LONGREACH",
-        "name": "Long Reach",
-        "description": "Uses moves without making contact with the target."
+        "id": "OPPORTUNIST",
+        "name": "Opportunist",
+        "description": "Copies an opponent's stat boost during a turn."
       }
     ],
     "hidden_abilities": [
@@ -346377,22 +346377,22 @@
       }
     ],
     "base_stats": [
-      106,
+      96,
       58,
       65,
       70,
-      116,
+      108,
       85
     ],
     "base_stats_dict": {
-      "HP": 106,
+      "HP": 96,
       "ATK": 58,
       "DEF": 65,
-      "SPA": 116,
+      "SPA": 108,
       "SPD": 85,
       "SPE": 70
     },
-    "base_stat_total": 500,
+    "base_stat_total": 482,
     "growth_rate": "Slow",
     "gender_ratio": "FemaleOneEighth",
     "gender_ratio_display": "Male: 7/8, Female: 1/8",
@@ -365111,17 +365111,17 @@
     "base_stats": [
       40,
       65,
-      35,
+      40,
       70,
-      65,
-      35
+      55,
+      40
     ],
     "base_stats_dict": {
       "HP": 40,
       "ATK": 65,
-      "DEF": 35,
-      "SPA": 65,
-      "SPD": 35,
+      "DEF": 40,
+      "SPA": 55,
+      "SPD": 40,
       "SPE": 70
     },
     "base_stat_total": 310,
@@ -366067,17 +366067,17 @@
     "base_stats": [
       74,
       95,
-      53,
+      62,
       115,
-      90,
-      53
+      72,
+      62
     ],
     "base_stats_dict": {
       "HP": 74,
       "ATK": 95,
-      "DEF": 53,
-      "SPA": 90,
-      "SPD": 53,
+      "DEF": 62,
+      "SPA": 72,
+      "SPD": 62,
       "SPE": 115
     },
     "base_stat_total": 480,
@@ -402015,19 +402015,19 @@
     ],
     "base_stats": [
       95,
-      75,
-      100,
-      50,
-      60,
-      110
+      125,
+      90,
+      55,
+      35,
+      90
     ],
     "base_stats_dict": {
       "HP": 95,
-      "ATK": 75,
-      "DEF": 100,
-      "SPA": 60,
-      "SPD": 110,
-      "SPE": 50
+      "ATK": 125,
+      "DEF": 90,
+      "SPA": 35,
+      "SPD": 90,
+      "SPE": 55
     },
     "base_stat_total": 490,
     "growth_rate": "Medium",
@@ -415346,7 +415346,7 @@
     ],
     "base_stats": [
       103,
-      59,
+      64,
       70,
       50,
       87,
@@ -415354,13 +415354,13 @@
     ],
     "base_stats_dict": {
       "HP": 103,
-      "ATK": 59,
+      "ATK": 64,
       "DEF": 70,
       "SPA": 87,
       "SPD": 121,
       "SPE": 50
     },
-    "base_stat_total": 490,
+    "base_stat_total": 495,
     "growth_rate": "Slow",
     "gender_ratio": "Genderless",
     "gender_ratio_display": "Genderless",
@@ -439285,21 +439285,21 @@
     ],
     "base_stats": [
       76,
-      116,
-      64,
+      114,
+      62,
       100,
-      75,
-      64
+      66,
+      62
     ],
     "base_stats_dict": {
       "HP": 76,
-      "ATK": 116,
-      "DEF": 64,
-      "SPA": 75,
-      "SPD": 64,
+      "ATK": 114,
+      "DEF": 62,
+      "SPA": 66,
+      "SPD": 62,
       "SPE": 100
     },
-    "base_stat_total": 495,
+    "base_stat_total": 480,
     "growth_rate": "Parabolic",
     "gender_ratio": "Female50Percent",
     "gender_ratio_display": "Male: 1/2, Female: 1/2",
@@ -470216,18 +470216,18 @@
       65,
       51,
       36,
-      60,
+      65,
       46
     ],
     "base_stats_dict": {
       "HP": 82,
       "ATK": 65,
       "DEF": 51,
-      "SPA": 60,
+      "SPA": 65,
       "SPD": 46,
       "SPE": 36
     },
-    "base_stat_total": 340,
+    "base_stat_total": 345,
     "growth_rate": "Slow",
     "gender_ratio": "FemaleOneEighth",
     "gender_ratio_display": "Male: 7/8, Female: 1/8",
@@ -471228,18 +471228,18 @@
       85,
       76,
       61,
-      80,
+      85,
       71
     ],
     "base_stats_dict": {
       "HP": 107,
       "ATK": 85,
       "DEF": 76,
-      "SPA": 80,
+      "SPA": 85,
       "SPD": 71,
       "SPE": 61
     },
-    "base_stat_total": 480,
+    "base_stat_total": 485,
     "growth_rate": "Slow",
     "gender_ratio": "FemaleOneEighth",
     "gender_ratio_display": "Male: 7/8, Female: 1/8",
