@@ -412,10 +412,10 @@
     }
 
     .detail-header {
-      display: flex;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
       gap: 20px;
       align-items: center;
-      flex-wrap: wrap;
       margin-bottom: 20px;
     }
 
@@ -424,6 +424,66 @@
       gap: 20px;
       align-items: center;
       flex-wrap: wrap;
+    }
+
+    .detail-header-left .detail-head-copy {
+      flex: 1 1 240px;
+      min-width: 0;
+    }
+
+    /* Type matchups, in the top right of an opened card. */
+    .matchups {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 4px 16px;
+    }
+
+    .matchup-row {
+      display: grid;
+      grid-template-columns: 112px minmax(0, 1fr);
+      gap: 12px;
+      align-items: center;
+      padding: 10px 0;
+    }
+
+    .matchup-row + .matchup-row {
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .matchup-label {
+      color: var(--muted-2);
+      font-size: 0.85rem;
+      line-height: 1.3;
+    }
+
+    .matchup-types {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .matchup-pill {
+      min-width: 0;
+      gap: 6px;
+      padding: 4px 10px 4px 4px;
+      font-size: 0.72rem;
+    }
+
+    .matchup-multiplier {
+      padding: 2px 6px;
+      border-radius: 999px;
+      background: rgba(0,0,0,0.45);
+      text-transform: none;
+      white-space: nowrap;
+    }
+
+    .matchup-none {
+      color: var(--muted);
+      font-size: 0.85rem;
     }
 
     .detail-sprite-wrap {
@@ -645,6 +705,7 @@
     }
 
     @media (max-width: 950px) {
+      .detail-header,
       .detail-grid {
         grid-template-columns: 1fr;
       }
@@ -670,6 +731,11 @@
 
       .detail-head-copy h2 {
         font-size: 1.7rem;
+      }
+
+      .matchup-row {
+        grid-template-columns: 1fr;
+        gap: 8px;
       }
     }
 
@@ -836,6 +902,40 @@
     FAIRY: "#D685AD"
   };
 
+  /**
+   * Defensive type chart: how each type fares when it is the one being hit.
+   * Anything not listed deals neutral damage. Mirrors PBS/types.txt in the game.
+   */
+  const TYPE_CHART = {
+    NORMAL: { weak: ["FIGHTING"], resist: [], immune: ["GHOST"] },
+    FIRE: { weak: ["WATER", "GROUND", "ROCK"], resist: ["FIRE", "GRASS", "ICE", "BUG", "STEEL", "FAIRY"], immune: [] },
+    WATER: { weak: ["ELECTRIC", "GRASS"], resist: ["FIRE", "WATER", "ICE", "STEEL"], immune: [] },
+    ELECTRIC: { weak: ["GROUND"], resist: ["ELECTRIC", "FLYING", "STEEL"], immune: [] },
+    GRASS: { weak: ["FIRE", "ICE", "POISON", "FLYING", "BUG"], resist: ["WATER", "ELECTRIC", "GRASS", "GROUND"], immune: [] },
+    ICE: { weak: ["FIRE", "FIGHTING", "ROCK", "STEEL"], resist: ["ICE"], immune: [] },
+    FIGHTING: { weak: ["FLYING", "PSYCHIC", "FAIRY"], resist: ["BUG", "ROCK", "DARK"], immune: [] },
+    POISON: { weak: ["GROUND", "PSYCHIC"], resist: ["GRASS", "FIGHTING", "POISON", "BUG", "FAIRY"], immune: [] },
+    GROUND: { weak: ["WATER", "GRASS", "ICE"], resist: ["POISON", "ROCK"], immune: ["ELECTRIC"] },
+    FLYING: { weak: ["ELECTRIC", "ICE", "ROCK"], resist: ["GRASS", "FIGHTING", "BUG"], immune: ["GROUND"] },
+    PSYCHIC: { weak: ["BUG", "GHOST", "DARK"], resist: ["FIGHTING", "PSYCHIC"], immune: [] },
+    BUG: { weak: ["FIRE", "FLYING", "ROCK"], resist: ["GRASS", "FIGHTING", "GROUND"], immune: [] },
+    ROCK: { weak: ["WATER", "GRASS", "FIGHTING", "GROUND", "STEEL"], resist: ["NORMAL", "FIRE", "POISON", "FLYING"], immune: [] },
+    GHOST: { weak: ["GHOST", "DARK"], resist: ["POISON", "BUG"], immune: ["NORMAL", "FIGHTING"] },
+    DRAGON: { weak: ["ICE", "DRAGON", "FAIRY"], resist: ["FIRE", "WATER", "ELECTRIC", "GRASS"], immune: [] },
+    DARK: { weak: ["FIGHTING", "BUG", "FAIRY"], resist: ["GHOST", "DARK"], immune: ["PSYCHIC"] },
+    STEEL: { weak: ["FIRE", "FIGHTING", "GROUND"], resist: ["NORMAL", "GRASS", "ICE", "FLYING", "PSYCHIC", "BUG", "ROCK", "DRAGON", "STEEL", "FAIRY"], immune: ["POISON"] },
+    FAIRY: { weak: ["POISON", "STEEL"], resist: ["FIGHTING", "BUG", "DARK"], immune: ["DRAGON"] }
+  };
+
+  const MULTIPLIER_LABELS = { 4: "x4", 2: "x2", 1: "x1", 0.5: "x1/2", 0.25: "x1/4", 0: "x0" };
+
+  const MATCHUP_ROWS = [
+    { label: "Super Effective", matches: multiplier => multiplier > 1 },
+    { label: "Neutral", matches: multiplier => multiplier === 1 },
+    { label: "Not Very Effective", matches: multiplier => multiplier > 0 && multiplier < 1 },
+    { label: "Immune", matches: multiplier => multiplier === 0 }
+  ];
+
   const DISPLAY_STAT_LABELS = ["HP", "ATK", "DEF", "SPA", "SPD", "SPE"];
 
   let allPokemon = [];
@@ -924,6 +1024,47 @@
     return safeArray(types)
       .map(type => `<span class="type-pill" style="background:${getTypeColor(type)};">${escapeHtml(type)}</span>`)
       .join("");
+  }
+
+  /** Damage multiplier of an attacking type against a Pokémon's combined types. */
+  function getTypeMultiplier(attackingType, defendingTypes) {
+    return [...new Set(safeArray(defendingTypes).map(type => String(type).toUpperCase()))]
+      .reduce((multiplier, type) => {
+        const chart = TYPE_CHART[type];
+        if (!chart) return multiplier;
+        if (chart.immune.includes(attackingType)) return 0;
+        if (chart.weak.includes(attackingType)) return multiplier * 2;
+        if (chart.resist.includes(attackingType)) return multiplier / 2;
+        return multiplier;
+      }, 1);
+  }
+
+  /**
+   * The four matchup rows, strongest multiplier first within each. Based on
+   * typing alone: abilities such as Levitate are not factored in.
+   */
+  function renderTypeMatchups(defendingTypes) {
+    const matchups = Object.keys(TYPE_CHART)
+      .map(type => ({ type, multiplier: getTypeMultiplier(type, defendingTypes) }))
+      .sort((a, b) => b.multiplier - a.multiplier);
+
+    return `
+      <div class="matchups" role="group" aria-label="Damage taken by attacking type">
+        ${MATCHUP_ROWS.map(row => {
+          const pills = matchups
+            .filter(({ multiplier }) => row.matches(multiplier))
+            .map(({ type, multiplier }) => `<span class="type-pill matchup-pill" style="background:${getTypeColor(type)};"><span class="matchup-multiplier">${MULTIPLIER_LABELS[multiplier]}</span>${escapeHtml(type)}</span>`)
+            .join("");
+
+          return `
+            <div class="matchup-row">
+              <div class="matchup-label">${row.label}</div>
+              <div class="matchup-types">${pills || `<span class="matchup-none">None</span>`}</div>
+            </div>
+          `;
+        }).join("")}
+      </div>
+    `;
   }
 
   function getDisplayStats(entity) {
@@ -1855,6 +1996,8 @@
             <div class="type-row">${renderTypes(selectedPokemon.types)}</div>
           </div>
         </div>
+
+        ${renderTypeMatchups(selectedPokemon.types)}
       </div>
 
       <div class="detail-grid">
